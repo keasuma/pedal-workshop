@@ -1,0 +1,1 @@
+const fs=require('fs'),N=process.argv[2],{RtAudio}=require('Z:/pedal/masaustu/native/audify.node');require(N).liste();console.error('WASAPI bitti');new RtAudio(6).getDevices();console.error('ASIO bitti');

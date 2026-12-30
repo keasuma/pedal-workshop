@@ -1,0 +1,58 @@
+{
+  "name": "pedal-workshop",
+  "productName": "Pedal Workshop",
+  "version": "1.19.0",
+  "description": "Gitar efekt tasarım programı",
+  "author": "Pedal Workshop",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "prepare-app": "node ../build.js && node -e \"const f=require('fs');f.mkdirSync('app',{recursive:true});f.copyFileSync('../dist/pedal-workshop.html','app/index.html');f.copyFileSync('../dist/worklet.js','app/worklet.js')\"",
+    "start": "npm run prepare-app && electron .",
+    "dist": "npm run prepare-app && electron-builder --win --x64 --dir && makensis kurulum.nsi"
+  },
+  "devDependencies": {
+    "electron": "45.8.2",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "tr.pedalatolyesi.app",
+    "files": [
+      "main.js",
+      "preload.js",
+      "asio-host.js",
+      "ses-yolu.js",
+      "native/**",
+      "app/**"
+    ],
+    "asarUnpack": [
+      "native/**"
+    ],
+    "electronLanguages": [
+      "tr",
+      "en-US"
+    ],
+    "win": {
+      "icon": "icon.png",
+      "target": [
+        "dir"
+      ]
+    },
+    "publish": null,
+    "extraFiles": [
+      {
+        "from": "../LICENSE",
+        "to": "LICENSE.txt"
+      },
+      {
+        "from": "../UCUNCU-TARAF.md",
+        "to": "UCUNCU-TARAF.md"
+      },
+      {
+        "from": "../fonts/pedal/LISANS.txt",
+        "to": "YAZI-TIPI-LISANSLARI.txt"
+      }
+    ]
+  },
+  "license": "GPL-3.0-only"
+}

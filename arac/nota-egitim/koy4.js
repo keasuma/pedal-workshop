@@ -1,0 +1,1 @@
+const fs=require('fs'),[,,n,g,out]=process.argv;fs.writeFileSync(out||require('path').join(__dirname,'../../src/notaagi.js'),'/* Nota bulucunun ağırlıkları (8 bit). arac/nota-egitim ile üretilir. */\nconst NOTA_AGI = { k: [866, 192, 96, '+g+"], w: '"+fs.readFileSync('/tmp/nn/'+n+'.bin').toString('base64')+"' };\n");

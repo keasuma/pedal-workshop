@@ -1,0 +1,890 @@
+# Türkçe ⇒ İngilizce. {0}, {1} şablondaki yerlerdir, sıraları değişebilir. [dosya] başlığı altındakiler yalnız o dosyada geçerlidir, "⇒ =" çevrilmez demektir.
+%{0} ⇒ {0}%
+±%{0} ⇒ ±{0}%
+Kapat ⇒ Close
+Kapat{0} ⇒ Turn off
+Sil ⇒ Delete
+Kaydet ⇒ Record
+Kaydı bitir ⇒ Stop recording
+Sesi başlat ⇒ Start audio
+Sesi durdur ⇒ Stop audio
+Ses kapalı ⇒ Audio off
+Varsayılan ⇒ Default
+Geri al ⇒ Undo
+Yinele ⇒ Redo
+Gitar ⇒ Guitar
+Çıkış ⇒ Output
+Gitar girişi ⇒ Guitar input
+Bulunamadı. ⇒ Nothing found.
+Pedal ekle ⇒ Add pedal
+Pedalın görünümü ⇒ Pedal appearance
+Güç amfisi ⇒ Power amp
+Formül ⇒ Formula
+Pil ⇒ Battery
+Manyetik ⇒ Pickup
+Trafo ⇒ Transformer
+Hoparlör / kulaklık ⇒ Speaker / headphones
+İki yönlü anahtar ⇒ Two-way switch
+Transistör ⇒ Transistor
+Regülatör ⇒ Regulator
+Malzeme listesi ⇒ Parts list
+Parça yüzü ⇒ Component side
+Enstrüman ⇒ Instrument
+Metronom ⇒ Metronome
+Tempo vur ⇒ Tap tempo
+Kayda başla ⇒ Start recording
+Ses kartı ⇒ Sound card
+Kanal ⇒ Channel
+Tolerans ⇒ Tolerance
+{0}Görünüm ⇒ {0}Appearance
+Ayarlar ⇒ Settings
+Güncelleme notları ⇒ Release notes
+
+[html]
+Otomatik ⇒ Automatic
+Pedal Workshop ⇒ =
+Program ⇒ Program
+Ses gecikmesi ⇒ Audio latency
+Ses kartı ayarları ⇒ Sound card settings
+Kaynak ⇒ Source
+Ses kaynağı ⇒ Audio source
+Canlı gitar ⇒ Live guitar
+Örnekleme hızı ⇒ Sample rate
+Çıkış kanalları ⇒ Output channels
+Deneme rifi ⇒ Test riff
+Ses dosyası… ⇒ Audio file…
+Giriş ⇒ Input
+Giriş kazancı ⇒ Input gain
+Çıkış kazancı ⇒ Output gain
+Akort ⇒ Tuner
+Dosya ⇒ File
+Kılavuz ⇒ Guide
+Looper ve metronom ⇒ Looper and metronome
+Durdur ⇒ Stop
+Sil ⇒ Clear
+Boş ⇒ Empty
+Seviye ⇒ Level
+Yeri ⇒ Position
+Efektlerden sonra ⇒ After effects
+Efektlerden önce ⇒ Before effects
+Aç ⇒ Turn on
+Tempoya göre birkaç kez vur ⇒ Tap a few times in tempo
+Ölçü ⇒ Beats
+Ses ⇒ Volume
+Metronom açıkken kayıt ölçü başında başlar, döngü tam vuruşta kapanır ⇒ With the metronome on, recording starts at the top of the bar and the loop closes exactly on the beat
+Döngüyü ölçüye hizala ⇒ Align loop to the bar
+Pedal zinciri ⇒ Pedal chain
+Girişi ve çıkışı ses kartı yap ⇒ Use the sound card for input and output
+Yeniden tara ⇒ Rescan
+Windows ses ayarları ⇒ Windows sound settings
+Sürücü ⇒ Driver
+Tampon (küçüldükçe gecikme azalır) ⇒ Buffer (smaller means less latency)
+Sol / 1 ⇒ Left / 1
+Sağ / 2 ⇒ Right / 2
+Windows gecikme modu ⇒ Windows latency mode
+Normal (en uyumlu) ⇒ Normal (most compatible)
+Düşük (128 örnek) ⇒ Low (128 samples)
+En düşük (özel mod) ⇒ Lowest (exclusive mode)
+Işık hangi kartı izlesin ⇒ Sound card the light watches
+Giriş sinyali ⇒ Input signal
+
+[ui]
+Boş ⇒ =
+==Oktav ⇒ Octave
+biçim ⇒ format
+Ses motoru durdu. Sesi kapatıp yeniden başlat. ⇒ The audio engine stopped. Turn audio off and start it again.
+Burada ses girişi kullanılamıyor ⇒ Audio input is not available here
+Ses kartı giriş olarak seçildi. ⇒ Sound card selected as the input.
+Ses kartı görünmüyor, varsayılan giriş kullanılıyor. Dahili mikrofonsa ötmemesi için kulaklık tak. ⇒ No sound card found, using the default input. If that is the built-in microphone, wear headphones to avoid feedback.
+Giriş bağlantısı koptu. Kabloyu kontrol et; yeniden takınca ses kendiliğinden başlar. ⇒ The input was disconnected. Check the cable; audio restarts by itself when you plug it back in.
+Ses girişine izin yok. Windows Ayarlar, Gizlilik, Mikrofon bölümünde masaüstü uygulamalarına izin ver (tarayıcıdaysan sayfa iznini aç). ⇒ Audio input is not allowed. In Windows Settings, Privacy, Microphone, allow desktop apps (in a browser, allow it for this page).
+Ses girişi bulunamadı. Ses kartı takılı mı? ⇒ No audio input found. Is the sound card plugged in?
+Giriş başka bir program tarafından kullanılıyor. ⇒ The input is being used by another program.
+Ses açılamadı: ⇒ Could not start audio:
+Giriş yok ⇒ No input
+Ses girişine izin verilmedi. ⇒ Audio input was not allowed.
+Giriş açılamadı: ⇒ Could not open the input:
+Çıkış seçilemedi: ⇒ Could not select the output:
+Dosya hazır. "Sesi başlat" ile çal. ⇒ File ready. Press "Start audio" to play it.
+Bu dosya ses olarak açılamadı. ⇒ This file could not be opened as audio.
+, yedek motor ⇒ , fallback engine
+{0} kHz, çıkış gecikmesi {1} ms{2}{3} ⇒ {0} kHz, output latency {1} ms{2}{3}
+, işlemci %{0} ⇒ , CPU {0}%
+İşlemci yetişmiyor: ağır bir pedalı kapat ya da kalitesini 1x yap. Ayrıntı: Kılavuz, Ses bozuluyorsa. ⇒ The CPU cannot keep up: turn off a heavy pedal or set its quality to 1x. Details: Guide, If the sound breaks up.
+devre kararsız hale geldi ve susturuldu. Geri besleme yolunu kontrol et. ⇒ the circuit became unstable and was muted. Check the feedback path.
+devre çözülemedi. Kısa devre var mı? ⇒ the circuit could not be solved. Is there a short circuit?
+Kaydedilmedi. ⇒ Not saved.
+kayit.wav ⇒ recording.wav
+Önce sesi başlat. ⇒ Start audio first.
+Do ⇒ C
+Do♯ ⇒ C♯
+Re ⇒ D
+Re♯ ⇒ D♯
+Mi ⇒ E
+Fa ⇒ F
+Fa♯ ⇒ F♯
+Sol ⇒ G
+Sol♯ ⇒ G♯
+La ⇒ A
+La♯ ⇒ A♯
+Si ⇒ B
+açık ⇒ on
+kapalı ⇒ off
+Devre ⇒ Circuit
+Dijital ⇒ Digital
+Dijital efekt ⇒ Digital effect
+{0} aç/kapat ⇒ {0} on/off
+Aç/kapat ⇒ On/off
+<b></b>Gitar ⇒ <b></b>Guitar
+<b></b>Çıkış ⇒ <b></b>Output
+Temiz gitar geçiyor ⇒ Clean guitar passes through
+<b class="cond">{0}. çıkış</b>{1} ⇒ <b class="cond">Output {0}</b>{1}
+Yönü ⇒ Pan
+{0} sustur ⇒ Mute {0}
+Sustur ⇒ Mute
+Yalnız {0} çalsın ⇒ Play only {0}
+Tek duy ⇒ Solo
+Hoparlörde ⇒ At the speaker
+2. çıkışı ters çevir ⇒ Invert output 2
+3. çıkışı ters çevir ⇒ Invert output 3
+{0}. çıkış ⇒ Output {0}
+Bütün çıkışlara ortak ⇒ Shared by all outputs
+Çıkış sayısı ⇒ Outputs
+Çıkış sayısını azalt ⇒ Fewer outputs
+Çıkış sayısını artır ⇒ More outputs
+Benim pedallarım ⇒ My pedals
+Kendi devren ⇒ Your own circuit
+Kendi dijital efektin ⇒ Your own digital effect
+Hepsi ⇒ All
+Pedal ara ⇒ Search pedals
+Tür ⇒ Type
+Bu adla pedal yok. ⇒ No pedal with this name.
+Yerleştirmek için tıkla. R döndürür, F çevirir, Esc bırakır. ⇒ Click to place. R rotates, F flips, Esc cancels.
+Köşe için boşluğa, bitirmek için bir bacağa ya da tele tıkla. Esc bırakır. ⇒ Click empty space for a corner, a pin or wire to finish. Esc cancels.
+Sinyalini görmek istediğin tele ya da bacağa tıkla. ⇒ Click the wire or pin whose signal you want to see.
+Bir bacaktan başlayarak tel çek. Tekerlek yakınlaştırır, boşluğa sağ tuşla sürüklemek kaydırır. ⇒ Drag from a pin to draw a wire. The wheel zooms, right-dragging empty space pans.
+Dalgayı görmek için sesi başlat. ⇒ Start audio to see the waveform.
+Bir tele ya da bacağa tıkla. ⇒ Click a wire or a pin.
+Önce bir parça seç. ⇒ Select a part first.
+Yarı iletkenler ⇒ Semiconductors
+Entegreler ⇒ ICs
+Güç amfileri ⇒ Power amps
+Lamba ve trafo ⇒ Tubes and transformers
+Ses ve diğer ⇒ Sound and other
+Tel (W) ⇒ Wire (W)
+göster ⇒ show
+gizle ⇒ hide
+{0}: {1} model ⇒ {0}: {1} models
+{0} modeli {1} ⇒ {1} {0} models
+Parçalar ⇒ Parts
+Ara: TL072, pil… ⇒ Search: TL072, battery…
+Parça ara ⇒ Search parts
+Bloklar ⇒ Blocks
+Zincir boş ⇒ The chain is empty
+Hazır bir devreyle ya da boş bir şemayla başla. ⇒ Start with a ready-made circuit or an empty schematic.
+Ayrılmadan önce ⇒ Before the split
+Birleşince ⇒ After the mix
+Yeri ⇒ Position
+B sürümünün seviyesini A ile aynı yapar ⇒ Sets the level of version B to match A
+Seviyeleri eşitle ⇒ Match levels
+Şu an duyduğun sürüm kalır, öteki silinir ⇒ Keeps the version you hear now and deletes the other
+Bunu seç ⇒ Keep this
+Pedal adı ⇒ Pedal name
+Geri al (Ctrl+Z) ⇒ Undo (Ctrl+Z)
+Yinele (Ctrl+Y) ⇒ Redo (Ctrl+Y)
+İki sürüm arasında geç (T) ⇒ Switch between two versions (T)
+A sürümü ⇒ Version A
+B sürümü ⇒ Version B
+Zincirde sola taşı ⇒ Move left in the chain
+Zincirde sağa taşı ⇒ Move right in the chain
+Pedalı kopyala ⇒ Duplicate pedal
+Pedal ekle penceresinde görünür ⇒ Shows up in the Add pedal window
+{0}Sakla ⇒ {0}Save
+Pedalı sil ⇒ Delete pedal
+{0}Döndür ⇒ {0}Rotate
+{0}Çevir ⇒ {0}Flip
+Seçili parçayı sil (Delete) ⇒ Delete the selected part (Delete)
+{0}Parçayı sil ⇒ {0}Delete part
+Prob ⇒ Probe
+prob ⇒ probe
+Voltajlar ⇒ Voltages
+Bunu yap ⇒ Build it
+Uzaklaştır ⇒ Zoom out
+Yakınlaştır ⇒ Zoom in
+Şemayı ekrana sığdır ⇒ Fit the schematic to the screen
+Sığdır ⇒ Fit
+Devre şeması ⇒ Circuit schematic
+Öteki sürüm silindi. Geri al ile dönebilirsin. ⇒ The other version was deleted. Undo brings it back.
+"{0}" pedallarıma eklendi. ⇒ "{0}" was added to My pedals.
+Pedal silindi. Geri al ile dönebilirsin. ⇒ Pedal deleted. Undo brings it back.
+Devre çözülemedi. Kısa devre var mı? ⇒ The circuit could not be solved. Is there a short circuit?
+Çalışma noktası bulunamadı; devre beklenmedik davranabilir. ⇒ No operating point found; the circuit may behave unexpectedly.
+Bağlantılar tamam ⇒ Connections OK
+şase ⇒ ground
+Boş besleme bacakları otomatik bağlandı: {0}. ⇒ Unused supply pins were connected automatically: {0}.
+Soldan bir blok seç. Ses yukarıdan aşağıya akar. ⇒ Pick a block on the left. Sound flows from top to bottom.
+iki kanal ⇒ both channels
+yalnız sol ⇒ left only
+yalnız sağ ⇒ right only
+Kapalı ⇒ Off
+Açık ⇒ On
+Eğriyi fareyle çiz: yatay eksen giren, dikey eksen çıkan ses. ⇒ Draw the curve with the mouse: horizontal is the sound going in, vertical is the sound coming out.
+x giren ses, y önceki çıkış, t saniye, a b c düğmeler. sin, tanh, abs, min, max, pow, floor, clamp, noise() kullanılabilir. ⇒ x is the input, y the previous output, t is seconds, a b c are knobs. You can use sin, tanh, abs, min, max, pow, floor, clamp and noise().
+sabit ⇒ fixed
+vuruş ⇒ picking
+Modülasyon miktarı ⇒ Modulation amount
+{0} modülasyonu ⇒ {0} modulation
+Pedalın üstünde düğme olarak göster ⇒ Show as a knob on the pedal
+düğme ⇒ knob
+Yukarı ⇒ Up
+Aşağı ⇒ Down
+LFO {0} hızı ⇒ LFO {0} rate
+LFO'lar ⇒ LFOs
+Formül çalışıyor. ⇒ The formula works.
+. Son geçerli formül çalmaya devam ediyor. ⇒ . The last working formula keeps playing.
+Bant {0} MHz ⇒ Bandwidth {0} MHz
+hız {0} V/µs ⇒ slew rate {0} V/µs
+Sabit kazanç {0} ⇒ Fixed gain {0}
+Kazancı geri besleme dirençleri belirler ⇒ Gain is set by the feedback resistors
+tepe akım {0} A ⇒ peak current {0} A
+boş besleme bacağı {0}{1} V alır ⇒ an unconnected supply pin gets {0}{1} V
+iç direnç yaklaşık {0} Ω ⇒ internal resistance about {0} Ω
+en az {0} V giriş ister ⇒ needs at least {0} V input
+Çıkış akımdır; şaseye ya da op-amp’a dirençle bağla ⇒ The output is a current; connect it to ground or an op-amp through a resistor
+bias bacağına akım ver ⇒ feed current into the bias pin
+Etiket adı (aynı adlar birbirine bağlıdır) ⇒ Label name (same names are connected)
+Ad (pedalda görünür) ⇒ Name (shown on the pedal)
+Ad ⇒ Name
+Doluluk ⇒ Charge
+Modellerde ara… ⇒ Search models…
+Modellerde ara ⇒ Search models
+Model ({0} çeşit, açıklama için üstüne gel) ⇒ Model ({0} types, hover for details)
+A/B: şununla karşılaştır ⇒ A/B: compare with
+Model seç… ⇒ Choose a model…
+Lineer (B) ⇒ Linear (B)
+Logaritmik (A) ⇒ Logarithmic (A)
+Ters log (C) ⇒ Reverse log (C)
+Konum ⇒ Position
+Eğri ⇒ Taper
+{0} parça, {1} tel seçili. ⇒ {0} parts, {1} wires selected.
+Değerini değiştirmek için bir parçaya tıkla. ⇒ Click a part to change its value.
+Frekans yanıtı ⇒ Frequency response
+1x, hafif ⇒ 1x, light
+4x, en temiz ⇒ 4x, cleanest
+Dalga ⇒ Waveform
+Spektrum ⇒ Spectrum
+Pedal çıkış seviyesi ⇒ Pedal output level
+Kalite (yükseldikçe işlemci yükü artar) ⇒ Quality (higher uses more CPU)
+Prob: ort. {0} V, ±{1} V ⇒ Probe: avg {0} V, ±{1} V
+giren ⇒ in
+çıkan ⇒ out
+Sesi başlatınca burada görünür ⇒ Shows here once audio is on
+kesikli: {0} ⇒ dashed: {0}
+tepe {0} dB, {1} ⇒ peak {0} dB, {1}
+Dosya ⇒ File
+Çalışman bu bilgisayarda kendiliğinden saklanır. Yedeklemek ya da başka bilgisayara taşımak için dosyaya kaydet. ⇒ Your work is kept on this computer automatically. Save it to a file to back it up or move it to another computer.
+Zinciri kaydet ⇒ Save the chain
+Yalnız bu pedalı kaydet ⇒ Save only this pedal
+Dosyadan aç ⇒ Open from file
+Başlangıç zincirine dön ⇒ Back to the starting chain
+pedal-zinciri.json ⇒ pedal-chain.json
+Bu dosya bir pedal dosyası değil ya da bozuk. ⇒ This is not a pedal file, or it is damaged.
+Açık görünüm ⇒ Light theme
+Koyu görünüm ⇒ Dark theme
+
+[ui2]
+ASIO sürücüsü aranıyor… ⇒ Looking for ASIO drivers…
+Ses takıldığı için tampon {0} yapıldı. ⇒ The sound stuttered, so the buffer is now {0}.
+Otomatik tampon: {0} ⇒ Automatic buffer: {0}
+Enstrüman ⇒ =
+Ses kartı bağlı değil ⇒ Sound card not connected
+Ses kartı çalışıyor ⇒ Sound card running
+Ses kartı bağlı ⇒ Sound card connected
+Kart adları, sesi bir kez başlatıp mikrofon izni verince görünür. ⇒ Sound card names appear once you start audio and allow the microphone.
+USB kablosunu tak. Takılıysa başka bir USB girişi dene ve "Yeniden tara" de. ⇒ Plug in the USB cable. If it is plugged in, try another USB port and press "Rescan".
+Gitar bu karttan geliyor. ⇒ The guitar comes in through this card.
+Kart takılı ama şu an başka bir giriş ya da kaynak kullanılıyor. ⇒ The card is plugged in, but another input or source is in use.
+Kart takılı. Çalmak için sesi başlat. ⇒ The card is plugged in. Start audio to play.
+Yalnızca ses çıkışı görünüyor, gitar girişi görünmüyor. ⇒ Only the audio output is visible, not the guitar input.
+Otomatik ⇒ Automatic
+Tek giriş ⇒ Single input
+WASAPI özel mod: ⇒ WASAPI exclusive mode:
+Özel mod: çalarken öteki programların sesi bu karttan çıkmaz. ⇒ Exclusive mode: while you play, other programs cannot use this card.
+Tampon ve örnekleme hızı JACK'ten gelir. ⇒ The buffer and sample rate come from JACK.
+Daha az gecikme için Sürücü'den WASAPI özel modu seç. ⇒ For less delay, choose WASAPI exclusive mode under Driver.
+amfi sesi, sol ⇒ amp sound, left
+amfi sesi, sağ ⇒ amp sound, right
+ön amfi ⇒ preamp
+temiz gitar ⇒ clean guitar
+mikrofon ⇒ microphone
+kabin mikrofonu 1 ⇒ cabinet mic 1
+kabin mikrofonu 2 ⇒ cabinet mic 2
+bilgisayar sesi ⇒ computer sound
+işlenmiş, sol ⇒ processed, left
+işlenmiş, sağ ⇒ processed, right
+Cihazın kendi tonu üst üste binmesin diye 7. girişi seç; cihazın ayarlarında USB 7 kaynağı Guitar olmalı. ⇒ Choose input 7 so the tone of the device does not overlap; in the settings of the device the USB 7 source must be Guitar.
+Ses kartının ASIO sürücüsü kurulu değil. Kartın kendi ASIO sürücüsü ya da ASIO4ALL kuruluysa gecikme çok azalır. ⇒ The ASIO driver of the sound card is not installed. With the card's own ASIO driver or ASIO4ALL installed, the delay is much lower.
+Daha az gecikme için Sürücü'den ASIO'yu seç. ⇒ For less delay, choose ASIO under Driver.
+Bu amfi yalnız işlenmiş ses yollar. Amfide temiz kanalı seç, programda kabin kullanma. ⇒ This amp only sends processed sound. Choose the clean channel on the amp and do not use a cabinet in the program.
+Amfinin temiz gitar kanalı görünmüyor. Amfinin USB ses sürücüsü kuruluysa Sürücü kutusundan ASIO'yu seç. ⇒ The clean guitar channel of the amp is not visible. If the USB audio driver of the amp is installed, choose ASIO in the Driver box.
+Amfi kendi sesini de çalar; üst üste binmemesi için amfide temiz bir ses seç. ⇒ The amp also plays its own sound; choose a clean voice on the amp so the two do not overlap.
+Sol / 1 ⇒ Left / 1
+Sağ / 2 ⇒ Right / 2
+Giriş {0} ⇒ Input {0}
+Yeni bir ses kartı takıldı. Kullanmak için Ses kartı penceresinden seç. ⇒ A new sound card is connected. To use it, choose it in the Sound card window.
+Ses kartı takıldı. ⇒ Sound card connected.
+Ses kartı çıkarıldı. ⇒ Sound card disconnected.
+Ses kartları yeniden tarandı. ⇒ Sound cards rescanned.
+Giriş açılamadı: ⇒ Could not open the input:
+Bu kartın ses çıkışı görünmüyor; çıkış değiştirilmedi. ⇒ This card shows no audio output, so the output was not changed.
+Windows (standart) ⇒ Windows (standard)
+ASIO sürücüleri okunamadı: ⇒ Could not read the ASIO drivers:
+ASIO sürücüsü kurulu ama kart şu an açılamıyor. Kartı çıkarıp tak, kartı kullanan öteki programları kapat, sonra "Yeniden tara" de. ⇒ The ASIO driver is installed, but the card cannot be opened right now. Unplug and replug it, close other programs that use it, then press "Rescan".
+Bu bilgisayarda ASIO sürücüsü bulunamadı. ⇒ No ASIO driver was found on this computer.
+ASIO sürücüsü hazır ve seçildi. ⇒ The ASIO driver is ready and selected.
+ASIO sürücüsü hazır. Daha az gecikme için Ses kartı penceresinden seç. ⇒ The ASIO driver is ready. For less latency, choose it in the Sound card window.
+ASIO sürücüsü hazır. ⇒ The ASIO driver is ready.
+Ses sürücüsü durdu ⇒ The sound driver stopped
+Ses sürücüsü açılamadı ( ⇒ Could not open the sound driver (
+). Kart takılı mı, başka program kullanıyor mu? ⇒ ). Is the card plugged in, or is another program using it?
+B, A'nın kopyası olarak açıldı. Değiştir, sonra T ile aralarında geç. ⇒ B was created as a copy of A. Change it, then switch between them with T.
+A: {0}, B: {1}. T ile aralarında geç. ⇒ A: {0}, B: {1}. Switch between them with T.
+Sürümlerden biri ses vermiyor, seviye eşitlenemedi. ⇒ One of the versions makes no sound, so the levels could not be matched.
+B'nin çıkış seviyesi {0} dB yapıldı; ikisi artık aynı gürlükte. ⇒ The output level of B was set to {0} dB; both are now equally loud.
+Dirençler ⇒ Resistors
+Kapasitörler ⇒ Capacitors
+Potlar ⇒ Pots
+Transistör kazancı ⇒ Transistor gain
+Başka örnek dinle ⇒ Hear another sample
+Rastgele bir örneği dinle ⇒ Hear a random sample
+Tam değerlere dön ⇒ Back to exact values
+Hesaplanıyor… ⇒ Calculating…
+Duymak için sesi başlat. ⇒ Start audio to hear it.
+Hesaplanıyor… {0}/40 ⇒ Calculating… {0}/40
+Kulakla zor duyulur. ⇒ Hard to hear.
+Ton biraz değişir. ⇒ The tone changes a little.
+Belirgin fark; bu devrede daha düşük toleranslı parça seç. ⇒ A clear difference; choose tighter tolerance parts for this circuit.
+{0} örnek çalışma noktası bulamadı. ⇒ {0} samples found no operating point.
+40 rastgele yapımda en büyük fark {0} dB ({1}). {2} {3} ⇒ Largest difference over 40 random builds: {0} dB ({1}). {2} {3}
+A mikrofonu ⇒ Microphone A
+B mikrofonu ⇒ Microphone B
+Dosya seçilmedi (hazır 4x12 çalar) ⇒ No file chosen (plays the built-in 4x12)
+Yok ⇒ None
+A dosyasını listeden sil ⇒ Remove file A from the list
+WAV dosyası yükle ⇒ Load a WAV file
+Dosyaları pencereye sürükleyip de bırakabilirsin. İlk 170 ms kullanılır; stereo dosya desteklenir. İkisini de seçersen "A / B mikrofon" ile karıştırırsın. ⇒ You can also drop files onto the window. The first 170 ms are used; stereo files work. If you choose both, mix them with "Mic A / B".
+Başka bir pedal kullandığı için dosya listede kaldı. ⇒ The file stays in the list because another pedal uses it.
+IR dosyası listeden silindi. ⇒ The IR file was removed from the list.
+boş ⇒ empty
+"{0}" IR olarak okunamadı. ⇒ "{0}" could not be read as an IR.
+Saklama alanı doldu; bu dosyalar program kapanınca kaybolur. Kullanmadığın IR'leri listeden sil. ⇒ Storage is full; these files will be lost when the program closes. Remove the IRs you do not use.
+Cabinet IR pedalı eklendi. ⇒ The Cabinet IR pedal was added.
+{0} IR yüklendi, ilk ikisi seçildi. ⇒ {0} IRs loaded, the first two are selected.
+IR yüklendi. ⇒ IR loaded.
+kapalı ⇒ off
+orta ⇒ center
+sol ⇒ left
+sağ ⇒ right
+{0} %{1} ⇒ {0} {1}%
+Pedalların 1. çıkışta. 2. çıkıştan temiz gitar geçiyor; oraya piyano ya da başka pedal ekle. ⇒ Your pedals are on output 1. Clean guitar passes through output 2; add a piano or another pedal there.
+3. çıkış eklendi, ondan temiz gitar geçiyor. ⇒ Output 3 added; clean guitar passes through it.
+{0}. çıkıştaki {1} pedal kapatılıp {2}. çıkışın sonuna taşındı. Geri al ile dönebilirsin. ⇒ {1} pedals from output {0} were switched off and moved to the end of output {2}. You can undo this.
+Looper için önce sesi başlat. ⇒ Start audio first to use the looper.
+Boş ⇒ Empty
+Ölçü bekleniyor… ⇒ Waiting for the bar…
+Döngüyü kapat ⇒ Close the loop
+Üstüne kaydet ⇒ Overdub
+Kaydı bitir ⇒ Stop overdub
+Çal ⇒ Play
+Bekliyor ⇒ Waiting
+Kayıt {0} / {1} sn ⇒ Recording {0} / {1} s
+Durdu ⇒ Stopped
+Üstüne kayıt ⇒ Overdub
+Çalıyor ⇒ Playing
+{0} {1} / {2} sn ⇒ {0} {1} / {2} s
+Metronom için önce sesi başlat. ⇒ Start audio first to use the metronome.
+Aç ⇒ Turn on
+Yeri değiştirmeden önce döngüyü sil. ⇒ Clear the loop before changing its position.
+Klavye {0} ⇒ Keyboard {0}
+Nota ⇒ Note
+{0} {1}, kanal {2} ⇒ {0} {1}, channel {2}
+Looper: kayıt / çal ⇒ Looper: record / play
+Looper: durdur ⇒ Looper: stop
+Looper: geri al ⇒ Looper: undo
+Looper: sil ⇒ Looper: clear
+{0}: aç/kapat ⇒ {0}: on/off
+{0} artık "{1}" için çalışıyor. ⇒ {0} now controls "{1}".
+MIDI izni verilmedi. ⇒ MIDI access was not allowed.
+<b>{0}</b> seçildi. Şimdi ayak pedalını oynat, düğmesine bas ya da klavyede bir tuşa bas. ⇒ <b>{0}</b> selected. Now move the foot pedal, press its button or press a key on the keyboard.
+Eşlemek istediğin pedal düğmesine, ayak anahtarına ya da looper düğmesine tıkla. ⇒ Click the pedal knob, foot switch or looper button you want to map.
+Bitir ⇒ Done
+MIDI ayak pedalı ⇒ MIDI foot pedal
+Bağlı: ⇒ Connected:
+Bağlı MIDI cihazı görünmüyor. USB ile takınca kendiliğinden belirir. Klavye tuşlarını da eşleyebilirsin. ⇒ No MIDI device is connected. It appears by itself when you plug it in over USB. You can also map keyboard keys.
+Burada MIDI kullanılamıyor. Klavye tuşlarını yine de eşleyebilirsin. ⇒ MIDI is not available here. You can still map keyboard keys.
+Yeni eşleme öğret ⇒ Learn a new mapping
+Pedal artık zincirde yok ⇒ The pedal is no longer in the chain
+en az ⇒ min
+en çok ⇒ max
+Davranış ⇒ Behavior
+Her basışta değiştirir ⇒ Toggles on each press
+Pedalın konumunu izler ⇒ Follows the pedal position
+En az değeri en çoktan büyük yazarsan pedal ters çalışır. Anahtarın bir basışta açıp sonrakinde kapatıyorsa "Pedalın konumunu izler" seç. ⇒ If min is larger than max, the pedal works in reverse. If your switch turns on with one press and off with the next, choose "Follows the pedal position".
+Henüz eşleme yok. ⇒ No mappings yet.
+{0}: kendin yap ⇒ {0}: build it yourself
+Listeyi kaydet (CSV) ⇒ Save the list (CSV)
+Yapım sayfasını kaydet ⇒ Save the build page
+Delikli plaket yerleşimi ⇒ Perfboard layout
+Yerleşim hesaplanıyor… ⇒ Working out the layout…
+-malzeme.csv ⇒ -parts.csv
+-yapim.html ⇒ -build.html
+Lehim yüzü (aynalı) ⇒ Solder side (mirrored)
+Başka yerleşim dene ⇒ Try another layout
+{0} × {1} delik, {2} × {3} cm, {4} yalıtımlı tel ⇒ {0} × {1} holes, {2} × {3} cm, {4} insulated wires
+Bu devrede {0} V var. Delikli plaket bu gerilim için güvenli değildir ve bu gerilim öldürebilir; o yüzden yerleşim çıkarılmıyor. Malzeme listesini lamba soketli, topraklı bir şasede deneyimli biriyle kullan. ⇒ This circuit has {0} V in it. Perfboard is not safe at this voltage, and this voltage can kill, so no layout is made. Use the parts list with an experienced person, on an earthed chassis with tube sockets.
+Yerleşim hesaplanamadı: ⇒ The layout could not be made:
+Önce şemadaki hataları düzelt; yerleşim ondan sonra çıkar. ⇒ Fix the errors in the schematic first; then the layout appears.
+
+[netlist]
+GİRİŞ ⇒ IN
+ÇIKIŞ ⇒ OUT
+MAN ⇒ PU
+OK ⇒ OC
+Kaynak direnci ⇒ Source resistance
+Şase (GND) ⇒ Ground (GND)
+Besleme ⇒ Supply
+Gerilim ⇒ Voltage
+Etiket ⇒ Label
+Direnç ⇒ Resistor
+Kapasitör ⇒ Capacitor
+Kapasite ⇒ Capacitance
+Bobin ⇒ Inductor
+Endüktans ⇒ Inductance
+Potansiyometre ⇒ Potentiometer
+Toplam direnç ⇒ Total resistance
+Anahtar ⇒ Switch
+Diyot / LED ⇒ Diode / LED
+Lamba ⇒ Tube
+Güç amfisi (TDA, LM) ⇒ Power amp (TDA, LM)
+CMOS evirici ⇒ CMOS inverter
+Güç lambası (pentot) ⇒ Power tube (pentode)
+Pil / akü ⇒ Battery
+Regülatör, eksi çevirici ⇒ Regulator, negative converter
+Orta uçlu trafo ⇒ Center-tapped transformer
+Manyetik (pickup) ⇒ Pickup
+Optokuplör (vactrol) ⇒ Optocoupler (vactrol)
+LM386 güç amfisi ⇒ LM386 power amp
+9V alkalin ⇒ =
+12" gitar 8Ω ⇒ =
+SE çıkış 5k:8Ω ⇒ =
+PP çıkış 8k:8Ω ⇒ =
+{0}: "{1}" geçerli bir değer değil ⇒ {0}: "{1}" is not a valid value
+Besleme ({0} V) doğrudan şaseye bağlı, kısa devre ⇒ The supply ({0} V) is connected straight to ground, a short circuit
+Birden fazla giriş var, ilki kullanılıyor ⇒ There is more than one input; the first one is used
+Birden fazla çıkış var, ilki kullanılıyor ⇒ There is more than one output; the first one is used
+hiçbir yere bağlı değil ⇒ is not connected to anything
+bir ucu boşta ⇒ has one end unconnected
+Devrede "Gitar girişi" yok ⇒ The circuit has no "Guitar input"
+Devrede "Çıkış" yok ⇒ The circuit has no "Output"
+
+[yapim]
+Ç ⇒ O
+GİRİŞ ⇒ IN
+ÇIKIŞ ⇒ OUT
+ŞASE ⇒ GND
+OU ⇒ CT
+besleme ⇒ supply
+jak ⇒ jack
+besleme eksi / jak gövdeleri ⇒ supply negative / jack sleeves
+{0}: iki ucunda da gerilim farkı yok; kutupsuz (bipolar) ya da film kapasitör daha doğru olur. ⇒ {0}: there is no voltage across it; a non-polar or film capacitor is a better choice.
+{0} ({1}) metal güç kılıfıdır; soğutucuya vidalanır, plakete telle bağlanır. ⇒ {0} ({1}) is a metal power package; bolt it to a heatsink and wire it to the board.
+{0} ({1}): bacak sırası doğrulanmadı. Yerleşimdeki harflere göre doğru bacağı tak, sırayı veri sayfasından al. ⇒ {0} ({1}): the pin order is not verified. Match the pins to the letters in the layout, and take the order from the datasheet.
+{0} ({1}) ısınabilir; soğutucu tak. ⇒ {0} ({1}) can get hot; fit a heatsink.
+{0}: V+ bacağı için artı besleme bulunamadı. ⇒ {0}: no positive supply was found for the V+ pin.
+{0} ({1}): bacak düzeni farklıdır. İşlev harflerine göre (+, −, V−, Ç çıkış, V+) veri sayfasındaki bacaklara telle bağla. ⇒ {0} ({1}): its pinout is different. Wire it to the pins in the datasheet by function letter (+, −, V−, O output, V+).
+{0} ({1}): veri sayfasındaki tipik uygulama devresinin ek parçaları (kazanç, önyükleme, köprü) listede yok. ⇒ {0} ({1}): the extra parts of the typical application circuit in the datasheet (gain, bootstrap, bridge) are not in the list.
+{0} ({1}) çalışırken ısınır; soğutucusuz çalıştırma. ⇒ {0} ({1}) gets hot in use; do not run it without a heatsink.
+{0} yalnızca yüzey montaj kılıfta bulunabilir; SOIC-DIP adaptör plaketi gerekir. ⇒ {0} may only come in a surface-mount package; you need a SOIC-DIP adapter board.
+LM301A için 1 ve 8 numaralı bacakların arasına 33 pF kapasitör ekle (kompanzasyon). ⇒ For the LM301A, add a 33 pF capacitor between pins 1 and 8 (compensation).
+LM308 için 1 ve 8 numaralı bacakların arasına 30 pF kapasitör ekle (kompanzasyon). ⇒ For the LM308, add a 30 pF capacitor between pins 1 and 8 (compensation).
+Cb kapasitörleri şemada yok; entegre beslemelerini temizlemek için önerilir ve entegrenin dibine lehimlenir. ⇒ The Cb capacitors are not in the schematic; they are recommended to clean up the IC supplies and are soldered right next to the IC.
+Direnç, {0}, metal film ⇒ Resistor, {0}, metal film
+Seramik kapasitör ⇒ Ceramic capacitor
+Film kapasitör ⇒ Film capacitor
+Elektrolitik kapasitör ⇒ Electrolytic capacitor
+Bobin ⇒ Inductor
+Diyot ⇒ Diode
+Entegre (DIP) ⇒ IC (DIP)
+Güç amfisi entegresi ⇒ Power amp IC
+Optokuplör ⇒ Optocoupler
+Potansiyometre (B lineer, A logaritmik, C ters log) ⇒ Potentiometer (B linear, A logarithmic, C reverse log)
+Aç/kapat anahtarı ⇒ On/off switch
+Lamba ve soketi ⇒ Tube and socket
+, en az {0} V ⇒ , at least {0} V
+(öneri) ⇒ (suggested)
+DIP{0} soket ⇒ DIP{0} socket
+Entegreyi lehim ısısından korur (öneri) ⇒ Protects the IC from soldering heat (suggested)
+6.35 mm mono jak ⇒ 6.35 mm mono jack
+Gitar girişi ve çıkış ⇒ Guitar input and output
+Besleme (pil klipsi ya da adaptör girişi) ⇒ Supply (battery clip or adapter socket)
+Delikli plaket, 2.54 mm ⇒ Perfboard, 2.54 mm
+Bağlantı teli ve lehimle birlikte ⇒ With hook-up wire and solder
+Adet ⇒ Qty
+Değer ⇒ Value
+Parça ⇒ Part
+Şemadaki adı ⇒ Name in schematic
+Adet;Değer;Parça;Şemadaki adı ⇒ Qty;Value;Part;Name in schematic
+parçalar plakete sığmadı ⇒ the parts did not fit on the board
+Lehim yüzü ⇒ Solder side
+Mavi çizgiler: lehim yüzünde yalıtımlı telle birleştirilecek {0} bağlantı. ⇒ Blue lines: {0} connections to make with insulated wire on the solder side.
+Gri çizgiler lehimle ya da çıplak telle birleştirilen komşu deliklerdir. Potların 1-2-3 numaraları, bacaklar aşağı ve mil sana bakarken soldan sağadır. ⇒ Gray lines are neighboring holes joined with solder or bare wire. Pot pins 1-2-3 run left to right with the pins down and the shaft facing you.
+Bu yerleşim elektriksel bağlantıları şemayla aynı olacak biçimde üretildi, ama gerçek bir plakette denenmedi. Besleme vermeden önce bağlantıları ölçü aletiyle kontrol et. ⇒ This layout was generated to match the connections in the schematic, but it has not been tried on a real board. Check the connections with a meter before applying power.
+Parça yüzü (2:1 ölçek) ⇒ Component side (2:1 scale)
+Lehim yüzü (aynalı, 2:1 ölçek) ⇒ Solder side (mirrored, 2:1 scale)
+Notlar ⇒ Notes
+{0}: yapım ⇒ {0}: build
+Pedal Workshop yapım sayfası. Yazdırmak için Ctrl+P. ⇒ Pedal Workshop build page. Press Ctrl+P to print.
+
+[engine]
+yumuşak ⇒ soft
+sert ⇒ hard
+katlama ⇒ foldback
+diyot ⇒ diode
+tam dalga ⇒ full wave
+çizim ⇒ drawing
+sinüs ⇒ sine
+üçgen ⇒ triangle
+kare ⇒ square
+testere ⇒ sawtooth
+rastgele ⇒ random
+alçak geçiren ⇒ low pass
+yüksek geçiren ⇒ high pass
+bant ⇒ band
+çentik ⇒ notch
+tepe ⇒ peak
+alçak raf ⇒ low shelf
+yüksek raf ⇒ high shelf
+kararsız ⇒ =
+Kazanç ⇒ Gain
+Filtre ⇒ Filter
+Frekans ⇒ Frequency
+Tepe/raf ⇒ Peak/shelf
+Dalga şekillendirici ⇒ Waveshaper
+Sürüş ⇒ Drive
+Asimetri ⇒ Asymmetry
+Seviye ⇒ Level
+Karışım ⇒ Mix
+Lamba katı ⇒ Tube stage
+Çökme ⇒ Sag
+12AX7 ön kat ⇒ 12AX7 preamp stage
+6V6 / 6L6 güç katı ⇒ 6V6 / 6L6 power stage
+EL84 güç katı ⇒ EL84 power stage
+EL34 güç katı ⇒ EL34 power stage
+Amfi ton katı ⇒ Amp tone stack
+Bas ⇒ Bass
+Orta ⇒ Mid
+Tiz ⇒ Treble
+Amerikan temiz ⇒ American clean
+İngiliz rock ⇒ British rock
+Modern yüksek kazanç ⇒ Modern high gain
+Class A parlak ⇒ Class A bright
+Bit kırıcı ⇒ Bitcrusher
+Örnekleme ⇒ Sample rate
+Kompresör ⇒ Compressor
+Eşik ⇒ Threshold
+Oran ⇒ Ratio
+Atak ⇒ Attack
+Bırakma ⇒ Release
+Telafi ⇒ Makeup
+Gürültü kapısı ⇒ Noise gate
+Gecikme ⇒ Delay
+Süre ⇒ Time
+Tekrar ⇒ Repeats
+Ton ⇒ Tone
+Hız ⇒ Rate
+Derinlik ⇒ Depth
+Geri besleme ⇒ Feedback
+Kare dalga ⇒ Square wave
+Ring modülatör ⇒ Ring modulator
+Yarım ses ⇒ Semitones
+Ön gecikme ⇒ Pre-delay
+Kabin ⇒ Cabinet
+A / B mik. ⇒ Mic A / B
+Alt kesim ⇒ Low cut
+Üst kesim ⇒ High cut
+4x12 kapalı ⇒ 4x12 closed
+1x12 açık ⇒ 1x12 open
+1x8 küçük ⇒ 1x8 small
+Kendi IR dosyam ⇒ My own IR file
+1x12 tüvit ⇒ 1x12 tweed
+2x12 açık ⇒ 2x12 open
+4x12 büyük boy ⇒ 4x12 oversize
+2x15 kapalı ⇒ 2x15 closed
+2x12 çan ⇒ 2x12 chime
+Akustik gövde ⇒ Acoustic body
+Piyano ⇒ Piano
+Arp ⇒ Harp
+Koro ⇒ Choir
+Org ⇒ Organ
+Yaylı ⇒ Strings
+Çan ⇒ Bells
+Keman ⇒ Violin
+Viyola ⇒ Viola
+Çello ⇒ Cello
+Trompet ⇒ Trumpet
+Trombon ⇒ Trombone
+Saksofon ⇒ Saxophone
+Uzatma ⇒ Sustain
+Parlaklık ⇒ Brightness
+Oktav ⇒ Octave
+Anlaşılmayan karakter: ⇒ Unknown character:
+"{0}" bekleniyordu ⇒ "{0}" was expected
+Formül yarım kalmış ⇒ The formula is incomplete
+{0} {1} değer ister ⇒ {0} needs {1} values
+Bilinmeyen ad: ⇒ Unknown name:
+"{0}" burada olamaz ⇒ "{0}" cannot be here
+Fazladan ifade var ⇒ There is an extra expression
+
+[gorunum]
+stüdyo ⇒ =
+Sıcak el yazısı ⇒ Warm handwriting
+Kirli metal ⇒ Dirty metal
+Kalın blok ⇒ Bold block
+Tombul 60’lar ⇒ Chubby 60s
+Yuvarlak 70’ler ⇒ Round 70s
+Keskin serif ⇒ Sharp serif
+Fanfar ⇒ Fanfare
+Bando tabelası ⇒ Marching band sign
+Caz kulübü ⇒ Jazz club
+Geniş ve temiz ⇒ Wide and clean
+Cep radyosu ⇒ Pocket radio
+Şablon ⇒ Stencil
+Endüstriyel ⇒ Industrial
+Amfi tabelası ⇒ Amp badge
+Daktilo ⇒ Typewriter
+Yankılı neon ⇒ Echoing neon
+Katedral ⇒ Cathedral
+Dalgalı ⇒ Wavy
+Hız ⇒ Speed
+Uzay ⇒ Space
+Fırça ⇒ Brush
+Funk tabela ⇒ Funk sign
+Ağır mono ⇒ Heavy mono
+Sıkışık ⇒ Condensed
+Sahne kasası ⇒ Flight case
+Laboratuvar ⇒ Laboratory
+70’ler funk ⇒ 70s funk
+Taslak ⇒ Outline
+Neon tabela ⇒ Neon sign
+Gotik metal ⇒ Gothic metal
+Şişman ⇒ Fat
+Askeri ⇒ Military
+Beyzbol ⇒ Baseball
+Yuvarlak ince ⇒ Round thin
+Bozuk sinyal ⇒ Broken signal
+Dolgun yazı ⇒ Full script
+Teknik mono ⇒ Technical mono
+Korsan ⇒ Pirate
+Cam gibi ince ⇒ Glass thin
+Yumuşak kalın ⇒ Soft bold
+Ağır ve düz ⇒ Heavy and plain
+Köşeli dar ⇒ Angular narrow
+Üniversite ⇒ University
+Afiş ⇒ Poster
+Bant etiketi ⇒ Tape label
+Kalın fırça ⇒ Bold brush
+Kovboy ⇒ Cowboy
+Çizgi roman ⇒ Comic book
+Yüksek ve dar ⇒ Tall and narrow
+Şekerleme ⇒ Candy
+Uzay gemisi ⇒ Spaceship
+Yatık retro ⇒ Slanted retro
+Keçeli kalem ⇒ Felt pen
+Şişkin 60’lar ⇒ Puffy 60s
+Zarif serif ⇒ Elegant serif
+Dilimli ⇒ Sliced
+Klasik afiş ⇒ Classic poster
+Balon ⇒ Balloon
+80’ler synth ⇒ 80s synth
+Sıkı kalın ⇒ Tight bold
+Korku filmi ⇒ Horror film
+Yayvan ⇒ Broad
+Kare köşe ⇒ Square corners
+Demir kapı ⇒ Iron gate
+Eğik ⇒ Slanted
+Rüzgâr ⇒ Wind
+Yuvarlak sade ⇒ Round plain
+Çok geniş ⇒ Extra wide
+Eski tabela ⇒ Old sign
+Zarif art nouveau ⇒ Elegant art nouveau
+Yumuşak yuvarlak ⇒ Soft round
+Yarış eğik ⇒ Racing slant
+Kıvrımlı caz ⇒ Curly jazz
+Ağır western ⇒ Heavy western
+Köşeli zarif ⇒ Angular elegant
+Retro gelecek ⇒ Retro future
+Konser salonu ⇒ Concert hall
+Zarif el yazısı ⇒ Elegant handwriting
+El yazması ⇒ Manuscript
+Taş oyma ⇒ Stone carving
+Süslü serif ⇒ Ornate serif
+Davetiye ⇒ Invitation
+Konser afişi ⇒ Concert poster
+İnce İtalyan ⇒ Thin Italian
+Gotik harf ⇒ Blackletter
+Nota defteri ⇒ Music notebook
+Kuğu boynu ⇒ Swan neck
+Tok serif ⇒ Solid serif
+Siyah ⇒ Black
+Krom ⇒ Chrome
+Krem ⇒ Cream
+Gaga ⇒ Chicken head
+Stüdyo ⇒ Studio
+Piksel ⇒ Pixel
+Piyano tuşları ⇒ Piano keys
+Arp ⇒ Harp
+Hale ⇒ Halo
+Org boruları ⇒ Organ pipes
+Kanatlar ⇒ Wings
+Dizek ve notalar ⇒ Staff and notes
+Yumuşak kırpma ⇒ Soft clipping
+Sert kırpma ⇒ Hard clipping
+Köşeli dalga ⇒ Square wave
+Halkalar ⇒ Rings
+Bulut ⇒ Cloud
+Işınlar ⇒ Rays
+Yükselen çizgiler ⇒ Rising lines
+Hoparlör delikleri ⇒ Speaker holes
+Lamba ⇒ Tube
+Entegre ⇒ IC
+Güç ⇒ Power
+Tüvit kumaş ⇒ Tweed cloth
+Delik işaretleri ⇒ Drill marks
+Yankı ⇒ Echo
+Kemerler ⇒ Arches
+Dalgalar ⇒ Waves
+Hız çizgileri ⇒ Speed lines
+Girdap ⇒ Swirl
+Nabız ⇒ Pulse
+Açılan ağız ⇒ Opening mouth
+İki oktav ⇒ Two octaves
+Pikseller ⇒ Pixels
+İbre ⇒ Needle
+Darbe yanıtı ⇒ Impulse response
+Grafik ⇒ Graph
+Noktalı kâğıt ⇒ Dotted paper
+Kaydırıcılar ⇒ Sliders
+Bant makaraları ⇒ Tape reels
+Yaylar ⇒ Springs
+Plaka ⇒ Plate
+Yıldızlar ⇒ Stars
+Kara delik ⇒ Black hole
+Dönen korna ⇒ Rotating horn
+Teller ⇒ Strings
+Dilimler ⇒ Slices
+Telefon ⇒ Telephone
+Kapı ⇒ Gate
+Tavan ⇒ Ceiling
+Rastgele basamak ⇒ Random steps
+Açılan ses ⇒ Widening sound
+İç içe üçgenler ⇒ Nested triangles
+Bobin ⇒ Coil
+Dört hoparlör ⇒ Four speakers
+İki hoparlör ⇒ Two speakers
+Tek hoparlör ⇒ One speaker
+Boş ⇒ Blank
+Amfi kafası ⇒ Amp head
+Hoparlör kabini ⇒ Speaker cabinet
+Otomatik ⇒ Automatic
+Renk {0} ⇒ Color {0}
+<b style='{0}'>{1}</b><small>Otomatik</small> ⇒ <b style='{0}'>{1}</b><small>Automatic</small>
+Gövde biçimi ⇒ Body shape
+Yazı tipi ⇒ Font
+Gövde rengi ⇒ Body color
+Başka renk ⇒ Another color
+Düğmeler ⇒ Knobs
+Yüz çizimi ⇒ Face art
+
+[amfiyuz]
+Yaprak ⇒ Leaf
+Altıgen ⇒ Hexagon
+Kubbe ⇒ Dome
+Fildişi ⇒ Ivory
+Kama ⇒ Wedge
+Önceki kabin ⇒ Previous cabinet
+Sonraki kabin ⇒ Next cabinet
+
+[enstyuz]
+Çini ⇒ Tile
+
+[ad]
+Boş devre ⇒ Empty circuit
+Boş dijital efekt ⇒ Empty digital effect
+Amfi ⇒ Amp
+Kabin ⇒ Cabinet
+Bozulma ⇒ Distortion
+Gecikme ⇒ Delay
+Modülasyon ⇒ Modulation
+Filtre ⇒ Filter
+Dinamik ⇒ Dynamics
+Ses değiştirici ⇒ Pitch and synth
+Araçlar ⇒ Tools
+Enstrüman ⇒ Instrument
+Germanyum ⇒ Germanium
+Güç ve sürücü ⇒ Power and driver
+Raydan raya ⇒ Rail to rail
+Tek besleme ⇒ Single supply
+FET girişli ⇒ FET input
+Bipolar girişli ⇒ Bipolar input
+D sınıfı ⇒ Class D
+Sabit kazançlı ⇒ Fixed gain
+Kazancı dirençle ayarlanan ⇒ Gain set by resistors
+LM386 ailesi, pille çalışır ⇒ LM386 family, runs on batteries
+P kanal ⇒ P channel
+N kanal ⇒ N channel
+Silisyum ⇒ Silicon
+LED kırmızı ⇒ LED red
+LED sarı ⇒ LED yellow
+LED yeşil ⇒ LED green
+LED mavi ⇒ LED blue
+LED beyaz ⇒ LED white
+LED kızılötesi ⇒ LED infrared
+9V alkalin ⇒ 9V alkaline
+9V çinko-karbon ⇒ 9V carbon-zinc
+9V NiMH şarjlı ⇒ 9V NiMH rechargeable
+9V lityum ⇒ 9V lithium
+12V akü ⇒ 12V lead-acid
+12" gitar 8Ω ⇒ 12" guitar 8Ω
+12" gitar 16Ω ⇒ 12" guitar 16Ω
+10" gitar 8Ω ⇒ 10" guitar 8Ω
+10" gitar 4Ω ⇒ 10" guitar 4Ω
+15" bas 8Ω ⇒ 15" bass 8Ω
+2" küçük 8Ω ⇒ 2" small 8Ω
+Kulaklık 32Ω ⇒ Headphones 32Ω
+Kulaklık 300Ω ⇒ Headphones 300Ω
+Yapay yük 8Ω ⇒ Dummy load 8Ω
+Telecaster köprü ⇒ Telecaster bridge
+Yüksek çıkışlı humbucker ⇒ High-output humbucker
+SE çıkış 5k:8Ω ⇒ SE output 5k:8Ω
+SE çıkış 2.5k:8Ω ⇒ SE output 2.5k:8Ω
+Ses 10k:600Ω ⇒ Audio 10k:600Ω
+Ses 600:600Ω ⇒ Audio 600:600Ω
+Mikrofon 1:10 ⇒ Microphone 1:10
+Sürücü 1k:8Ω ⇒ Driver 1k:8Ω
+PP çıkış 8k:8Ω ⇒ PP output 8k:8Ω
+PP çıkış 6.6k:8Ω ⇒ PP output 6.6k:8Ω
+PP çıkış 4.2k:8Ω ⇒ PP output 4.2k:8Ω
+Ses 1k OU:8Ω ⇒ Audio 1k CT:8Ω
+Ses 10k OU:10k ⇒ Audio 10k CT:10k
+sürücü bulunamadı ⇒ driver not found
+sürücü yanıt vermedi ⇒ the driver did not respond
+sürücü süreci kapandı ⇒ the driver process closed
+kart başka bir program tarafından kullanılıyor ⇒ another program is using the card
+Windows'ta bu kart için özel mod kapalı ⇒ exclusive mode is turned off for this card in Windows
+kart bu ayarları özel modda desteklemiyor ⇒ the card does not support these settings in exclusive mode
+kart çıkarıldı ⇒ the card was unplugged
+Windows mikrofon izni kapalı ⇒ microphone access is turned off in Windows
+JACK kurulu değil ⇒ JACK is not installed
+JACK sunucusu çalışmıyor, önce onu başlat ⇒ the JACK server is not running, start it first
+JACK sunucusu kapandı ⇒ the JACK server closed
+JACK tampon boyu değişti, sesi yeniden başlat ⇒ the JACK buffer size changed, start the audio again

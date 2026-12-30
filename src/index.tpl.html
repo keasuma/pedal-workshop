@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><script>globalThis.EN = false; try { EN = localStorage.getItem('pedal-dil') === 'en'; } catch (e) {} if (EN) document.documentElement.lang = 'en';</script><title>Pedal Workshop</title>
+<meta name="claude:search" content="Gitar için gerçek zamanlı efekt tasarım uygulaması. Kullanıcı op-amp, direnç, kapasitör, diyot, transistör ve LM386 ile şema çizip devreyi canlı duyar ya da dijital blokları, dalga eğrilerini ve formülleri dizerek efekt kurar. Koyu pedal tahtası üzerinde her biri kendi yazı tipi, düğmesi ve çizimiyle gelen pedallar, altında devre editörü, osiloskop, spektrum ve frekans yanıtı grafikleri vardır. Gitar amfi simülatörü, pedalboard, circuit simulator, guitar effects.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>/*FONTS*/
+/*CSS*/</style></head><body>
+<div id="mbar" hidden><button data-mn="0">Program</button><button data-mn="1">Ses gecikmesi</button><button id="surum" title="Güncelleme notları"></button></div>
+<header>
+<h1>Pedal Workshop</h1>
+<button id="go" class="pri">Sesi başlat</button>
+<button id="card" data-s="" title="Ses kartı ayarları"><i></i><span>Ses kartı</span></button>
+<label><span class="kay">Kaynak</span> <select id="src" aria-label="Kaynak" title="Ses kaynağı"><option value="mic">Canlı gitar</option><option value="riff">Deneme rifi</option><option value="file">Ses dosyası…</option></select></label>
+<div class="lev"><span>Giriş <output id="igo">0 dB</output></span><input id="ig" type="range" min="-24" max="36" step="0.5" value="0" aria-label="Giriş kazancı"><div class="bar"><i id="im"></i></div></div>
+<div class="lev"><span>Çıkış <output id="ogo">-6 dB</output></span><input id="og" type="range" min="-48" max="12" step="0.5" value="-6" aria-label="Çıkış kazancı"><div class="bar"><i id="om"></i></div></div>
+<span class="sp"></span>
+<button id="loopb" aria-pressed="false">Looper</button><button id="midib" aria-pressed="false">MIDI</button><button id="tuner" aria-pressed="false">Akort</button><button id="rec" aria-pressed="false">Kaydet</button><button id="files">Dosya</button><button id="ayar">Ayarlar</button><button id="help" title="F1">Kılavuz</button><claude-share></claude-share>
+<span id="tun" class="cond" hidden>–</span>
+<input id="af" type="file" accept="audio/*" hidden><input id="jf" type="file" accept=".json,application/json" hidden><input id="irf" type="file" accept="audio/*,.wav" multiple hidden>
+</header>
+<section id="strip" hidden aria-label="Looper ve metronom">
+<div class="grp"><b class="cond">Looper</b><button id="lmain" class="pri" data-mt="l:main">Kayda başla</button><button id="lstop" data-mt="l:stop">Durdur</button><button id="lundo" data-mt="l:undo">Geri al</button><button id="lclear" data-mt="l:clear">Sil</button><div class="lp"><div class="bar"><i id="lbar"></i></div><span id="ltxt">Boş</span></div><label>Seviye <input id="llv" type="range" min="0" max="1.5" step="0.01"></label><label>Yeri <select id="lpre"><option value="0">Efektlerden sonra</option><option value="1">Efektlerden önce</option></select></label></div>
+<div class="grp"><b class="cond">Metronom</b><button id="mon" aria-pressed="false" data-mt="m:on">Aç</button><label>Tempo <input id="bpm" type="number" min="30" max="300" step="1"></label><button id="tap" data-mt="m:tap" title="Tempoya göre birkaç kez vur">Tempo vur</button><label>Ölçü <select id="beats"><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option></select></label><span id="dots"></span><label>Ses <input id="mlv" type="range" min="0" max="1" step="0.01"></label><label title="Metronom açıkken kayıt ölçü başında başlar, döngü tam vuruşta kapanır"><input id="lal" type="checkbox"> Döngüyü ölçüye hizala</label></div>
+</section>
+<section id="board" aria-label="Pedal zinciri"></section>
+<main id="ed"><aside id="pal"></aside><section id="mid"></section><aside id="side"></aside></main>
+<footer><span id="stat">Ses kapalı</span><span class="sp"></span><button id="tema"></button></footer>
+<div id="toast" role="status" hidden></div>
+<dialog id="dlg"></dialog>
+<dialog id="cdlg"><div class="in"><div class="row"><h2 class="g">Ses kartı</h2><button data-x>Kapat</button></div>
+<div id="cst" data-s=""><i></i><div><b></b><p></p></div></div>
+<div class="row"><button id="cuse" class="pri">Girişi ve çıkışı ses kartı yap</button><button id="cgo">Sesi başlat</button><button id="cscan">Yeniden tara</button><button id="cwin" hidden>Windows ses ayarları</button></div>
+<div class="cgrid">
+<label class="f" id="lsys" hidden><span>Sürücü</span><select id="sys"><option value="">Windows</option></select></label>
+<label class="f" id="lbuf" hidden><span>Tampon (küçüldükçe gecikme azalır)</span><select id="buf"><option value="oto" selected>Otomatik</option><option>32</option><option>64</option><option>128</option><option>256</option><option>512</option></select></label>
+<label class="f" id="lin"><span>Giriş</span><select id="din"><option value="">Varsayılan</option></select></label>
+<label class="f" id="lhz"><span>Örnekleme hızı</span><select id="hz"><option value="">Otomatik</option></select></label>
+<label class="f" id="lch"><span>Kanal</span><select id="chn"><option value="0">Sol / 1</option><option value="1">Sağ / 2</option><option value="2">Stereo</option></select></label>
+<label class="f" id="loch" hidden><span>Çıkış kanalları</span><select id="och"></select></label>
+<label class="f" id="lout"><span>Çıkış</span><select id="dout"><option value="">Varsayılan</option></select></label>
+<label class="f" id="lmode" hidden><span>Windows gecikme modu</span><select id="wmode"><option value="normal">Normal (en uyumlu)</option><option value="low">Düşük (128 örnek)</option><option value="exclusive">En düşük (özel mod)</option></select></label>
+<label class="f"><span>Işık hangi kartı izlesin</span><select id="watch"></select></label>
+</div>
+<div><span class="note">Giriş sinyali</span><div class="bar"><i id="cim"></i></div></div><p class="note" id="cinfo"></p>
+</div></dialog>
+<script>/*SAYFA*/</script>
+<script id="eng">/*ENGINE*/</script>
+<script id="wk">/*WORKLET*/</script>
+<script>/*NETLIST*/</script>
+<script>/*LIBRARY*/</script>
+<script>/*YAPIM*/</script>
+<script>/*UI*/</script>
+<script>/*INGILIZCE*/</script>
+</body></html>

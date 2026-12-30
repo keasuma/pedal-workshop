@@ -1,0 +1,14 @@
+/* Ad değişikliği: eski adla kaydedilmiş zincir ve saklanan pedallar yeni adla, aynı ayarla açılır: node test/adlar.js */
+const { chromium } = require('playwright'), path = require('path'); global.PE = require('../dist/engine.js'); global.SCH = require('../src/netlist.js'); const LIB = require('../src/library.js'); (async () => {
+  let bad = 0; const ok = (n, c, x = '') => { if (!c) bad++; console.log(c ? 'ok  ' : 'FAIL', n, x); };
+  const names = [...LIB.CIR, ...LIB.DIG].map(c => c[0]); ok('adlar tekil', new Set(names).size === names.length); ok('eski adların hepsi bir pedala gider', Object.values(LIB.OLD).every(n => names.includes(n))); ok('eski ad kalmadı', !names.some(n => Object.hasOwn(LIB.OLD, n)));
+  const b = await chromium.launch(), pg = await b.newPage({ viewport: { width: 1440, height: 900 } }), er = []; pg.on('pageerror', e => er.push(e.message));
+  const old = Object.entries(LIB.OLD).map(([o, n], i) => { const k = LIB.CIR.findIndex(c => c[0] === n), p = k >= 0 ? LIB.circuit(k) : LIB.digital(LIB.DIG.findIndex(c => c[0] === n)); p.id = 'e' + i; p.name = p.tpl = o; if (p.blocks) p.blocks.forEach(b => { if ('mix' in b.p) b.p.mix = .123; }); return p; });
+  const own = { ...old[0], id: 'own', name: 'Benim Boost' }, noTpl = { ...LIB.digital(LIB.DIG.findIndex(c => c[0] === 'Compressor')), id: 'nt', name: 'Kompresör' }, custom = { ...LIB.digital(LIB.DIG.findIndex(c => c[0] === 'Boş dijital efekt')), id: 'cu', name: 'Robot', tpl: 'Boş dijital efekt' };
+  const rig = { v: 1, par: { on: false }, midi: [], chain: [...old, own, noTpl, custom] }; await pg.addInitScript(s => { if (!sessionStorage.x) { sessionStorage.x = 1; localStorage['pedal-rig'] = s; localStorage['pedal-mine'] = JSON.stringify(JSON.parse(s).chain.slice(0, 3)); } }, JSON.stringify(rig));
+  await pg.goto('file://' + path.resolve(__dirname, '../dist/pedal-workshop.html')); await pg.waitForTimeout(800);
+  const got = await pg.$$eval('.ped h3', l => l.map(e => e.textContent)), want = [...Object.values(LIB.OLD), 'Benim Boost', 'Compressor', 'Robot']; ok('zincirdeki adlar yenilendi, elle verilenler kaldı', JSON.stringify(got) === JSON.stringify(want), got.filter((n, i) => n !== want[i]));
+  await pg.click('.ped[data-id="e30"]'); await pg.fill('#pn', 'Deneme'); await pg.waitForTimeout(700); const s = await pg.evaluate(() => JSON.parse(localStorage['pedal-rig'])); ok('ayarlar aynı', s.chain.every(p => !p.blocks || p.id === 'nt' || p.id === 'cu' || p.blocks.every(b => !('mix' in b.p) || b.p.mix === .123)));
+  await pg.click('#addp'); await pg.fill('#lq', 'kompresör'); ok('eski adla arama', (await pg.locator('.lib button:visible em').allInnerTexts()).some(t => /compressor/i.test(t)), await pg.locator('.lib button:visible em').allInnerTexts());
+  ok('sayfa hatası yok', !er.length, er); console.log(bad ? 'HATA' : 'hepsi geçti'); await b.close(); process.exit(bad ? 1 : 0);
+})().catch(e => { console.log(e.message); process.exit(1); });

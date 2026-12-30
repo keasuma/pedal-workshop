@@ -1,0 +1,487 @@
+# Uzun metinler: parça açıklamaları, hazır pedal açıklamaları, kılavuz, güncelleme notları
+[aciklama]
+Gitarın sesi devreye buradan girer. ⇒ The guitar signal enters the circuit here.
+Kaynak direnci gitarın manyetiğini temsil eder. ⇒ The source resistance stands for the guitar pickup.
+Devrenin sesi buradan çıkar. ⇒ The sound of the circuit leaves here.
+Önünde kapasitör yoksa doğru akım sızar ve ses bozulabilir. ⇒ Without a capacitor in front, DC leaks through and the sound can break up.
+Devrenin 0 V noktası. Bütün gerilimler buna göre ölçülür. ⇒ The 0 V point of the circuit. All voltages are measured from here.
+Aynı devredeki bütün şaseler birbirine bağlıdır. ⇒ All grounds in a circuit are connected to each other.
+Devreyi besleyen sabit gerilim. ⇒ The fixed voltage that powers the circuit.
+Pedallarda genelde 9 V kullanılır. Gerilim arttıkça ses daha geç kırpılır. ⇒ Pedals usually use 9 V. With a higher voltage the sound clips later.
+Aynı adı taşıyan etiketler görünmez bir telle bağlıdır. ⇒ Labels with the same name are joined by an invisible wire.
+Vb gibi çok yere giden hatlarda şemayı sade tutar. ⇒ Keeps the schematic tidy for lines that go many places, such as Vb.
+Akımı sınırlar, gerilimi böler. ⇒ Limits current and divides voltage.
+Kazancı ve çalışma noktasını belirler. Değeri büyüdükçe daha az akım geçer. ⇒ Sets gain and operating point. The larger the value, the less current flows.
+Tizleri geçirir, basları ve doğru akımı keser. ⇒ Passes treble, blocks bass and DC.
+Seri bağlanınca bası azaltır, şaseye bağlanınca tizi azaltır. ⇒ In series it reduces bass; to ground it reduces treble.
+Basları geçirir, tizleri keser. ⇒ Passes bass, blocks treble.
+Wah ve ekolayzır devrelerinde kapasitörle birlikte bir frekansı öne çıkarır. ⇒ With a capacitor it brings out one frequency in wah and equalizer circuits.
+Elle ayarlanan direnç. Pedalda düğme olarak görünür. ⇒ A resistor you set by hand. It appears as a knob on the pedal.
+Ses için logaritmik (A), ton için lineer (B) eğri doğal hissettirir. ⇒ A logarithmic (A) taper feels natural for volume, a linear (B) one for tone.
+Bağlantıyı açar ya da kapatır. ⇒ Opens or closes a connection.
+Kırpma diyotunu devreye alıp çıkarmak gibi işlerde kullanılır. ⇒ Used for things like switching clipping diodes in and out.
+Sinyali iki yoldan birine gönderir. ⇒ Sends the signal down one of two paths.
+İki farklı kapasitör ya da diyot arasında seçim yapar. ⇒ Chooses between two different capacitors or diodes.
+Akımı tek yönde geçirir ve sesi belli bir gerilimde kırpar. ⇒ Passes current one way and clips the sound at a certain voltage.
+Ters yönde iki diyot yan yana konunca distortion oluşur. Gerilimi düşük olan daha çok kırpar ve sesi kısar. ⇒ Two diodes side by side in opposite directions make distortion. A lower voltage clips more and is quieter.
+Küçük bir akımla büyük bir akımı yönetir, sesi yükseltir. ⇒ Controls a large current with a small one and amplifies the sound.
+Fuzz ve boost devrelerinin temelidir. ⇒ The basis of fuzz and boost circuits.
+Gerilimle yönetilen transistör. Girişi gitarın sinyalini yormaz. ⇒ A transistor controlled by voltage. Its input does not load the guitar signal.
+Tampon, temiz yükseltme ve lamba benzeri kırılma için kullanılır. ⇒ Used for buffers, clean boost and tube-like breakup.
+Gerilimle yönetilen transistör. Küçükleri boost, büyükleri güç katı yapar. ⇒ A transistor controlled by voltage. Small ones make boosts, large ones make power stages.
+Girişi akım çekmez, statik elektrikten zarar görebilir. ⇒ Its input draws no current; static electricity can damage it.
+Isıtılan lamba. Aşırı sürülünce yumuşak ve sıcak bozulur. ⇒ A heated tube. When overdriven it distorts softly and warmly.
+Preamp katıdır. Tınısını yüksek gerilimde verir. ⇒ A preamp stage. It needs high voltage for its tone.
+Hoparlörü çıkış trafosu üzerinden süren güç lambası. ⇒ A power tube that drives the speaker through an output transformer.
+Yüksek gerilimle çalışır; gerçeğini yaparken hayati tehlike vardır. ⇒ Runs on high voltage; building a real one can be deadly.
+İki girişi arasındaki farkı çok büyüten entegre. ⇒ An IC that greatly amplifies the difference between its two inputs.
+Kazancını geri besleme dirençleri belirler. Boş besleme bacakları kendiliğinden bağlanır. ⇒ Feedback resistors set its gain. Unconnected supply pins are connected automatically.
+Pille çalışan küçük hoparlör amfisi. ⇒ A small battery-powered speaker amp.
+1 ile 8 arasına 10 µF koyunca kazanç 20’den 200’e çıkar. ⇒ 10 µF between pins 1 and 8 raises the gain from 20 to 200.
+Hoparlörü doğrudan sürebilen entegre amfi. ⇒ An IC amplifier that can drive a speaker directly.
+Gerçeğinde soğutucu ister. Boş besleme bacağı önerilen gerilime bağlanır. ⇒ A real one needs a heatsink. An unconnected supply pin gets the recommended voltage.
+Kazancı akımla ayarlanan yükselteç. ⇒ An amplifier whose gain is set by a current.
+Kompresör, tremolo ve phaser devrelerinde kullanılır. Çıkışı akımdır. ⇒ Used in compressor, tremolo and phaser circuits. Its output is a current.
+Sayısal evirici. Dirençle geri beslenince yumuşak kırpan yükselteç olur. ⇒ A digital inverter. With resistor feedback it becomes a soft-clipping amplifier.
+Lamba benzeri overdrive için kullanılır. ⇒ Used for tube-like overdrive.
+Devreyi besleyen pil. ⇒ The battery that powers the circuit.
+Bitmeye yaklaşınca gerilimi düşer, iç direnci artar. Fuzz’lar bu yüzden pilde farklı duyulur. ⇒ As it runs down, its voltage falls and its internal resistance rises. That is why fuzzes sound different on a battery.
+Beslemeyi sabit bir gerilime düşürür ya da eksiye çevirir. ⇒ Drops the supply to a fixed voltage or converts it to negative.
+Girişteki gerilim, çıkıştan en az düşüm payı kadar yüksek olmalıdır. ⇒ The input voltage must exceed the output by at least the dropout voltage.
+Elektriği sese çeviren yük. ⇒ The load that turns electricity into sound.
+Burada yalnızca elektriksel yüktür. Kabin tınısı için zincire 4x12 Cabinet pedalı ekle. ⇒ Here it is only an electrical load. For cabinet tone, add the 4x12 Cabinet pedal to the chain.
+İki sargı arasında gerilimi dönüştürür, bağlantıyı yalıtır. ⇒ Converts voltage between two windings and isolates them.
+Lambalı amfide hoparlöre uyum sağlar. ⇒ Matches a tube amp to its speaker.
+Ortasından uç çıkarılmış trafo. ⇒ A transformer with a tap at the center of the winding.
+İtme-çekme güç katlarında, oktav ve ring modülatör devrelerinde kullanılır. ⇒ Used in push-pull power stages, octave and ring modulator circuits.
+Tel titreşimini elektriğe çeviren gitar manyetiği. ⇒ The guitar pickup, which turns string vibration into electricity.
+Bobini ve kablo kapasitesi tizde bir tepe oluşturur. ⇒ Its coil and the cable capacitance create a peak in the treble.
+İçinde LED ve ışığa duyarlı direnç bulunur. ⇒ It holds an LED and a light-sensitive resistor.
+LED parladıkça direnç düşer. Tremolo, kompresör ve vibe devrelerinde kullanılır. ⇒ The brighter the LED, the lower the resistance. Used in tremolo, compressor and vibe circuits.
+Gitarda çaldığın notaları tanıyıp piyano, arp, koro, org, keman, viyola, çello, yaylı ya da çanla yeniden çalar. Birkaçını birlikte açabilirsin. Temiz gitar ister; distortion ve yankıdan önce koy. ⇒ Recognizes the notes you play on guitar and plays them again as piano, harp, choir, organ, violin, viola, cello, strings or bells. You can turn on several at once. It needs clean guitar; put it before distortion and echo.
+Lamba gibi kırpar. Çökme açılınca sert vuruşta besleme düşer, ses sıkışıp geri gelir. ⇒ Clips like a tube. With Sag up, hard picking pulls the supply down, so the sound squeezes and recovers.
+Lambalı amfilerdeki Bass, Mid ve Treble düğmeleri. Gerçek amfideki gibi biri öbürünü de etkiler. ⇒ The Bass, Mid and Treble knobs of tube amps. As on a real amp, each one affects the others.
+Sesi yükseltir ya da kısar. ⇒ Makes the sound louder or quieter.
+Seçtiğin frekansın altını, üstünü ya da çevresini bırakır. Wah da bununla yapılır. ⇒ Keeps what is below, above or around the frequency you choose. Wah is made with this too.
+Dalganın biçimini değiştirip distortion, fuzz ve overdrive üretir. ⇒ Reshapes the wave to make distortion, fuzz and overdrive.
+Çözünürlüğü ve örnekleme hızını düşürür. Eski oyun konsolu gibi tınlar. ⇒ Lowers resolution and sample rate. Sounds like an old game console.
+Gür sesi kısar, zayıf sesi öne çıkarır. Notalar daha uzun duyulur. ⇒ Turns loud sounds down and brings quiet ones up. Notes ring longer.
+Çalmadığında hışırtıyı keser. ⇒ Cuts the hiss when you are not playing.
+Sesi bekletip tekrarlar. ⇒ Holds the sound and repeats it.
+Sesin hafif kaymış kopyasını ekler. Kalınlık ya da jet efekti verir. ⇒ Adds a slightly shifted copy of the sound, for thickness or a jet effect.
+Bazı frekansları gezdirerek söndürür. Dönen, akışkan bir ses verir. ⇒ Sweeps notches through the sound. Gives a swirling, liquid tone.
+Ses seviyesini düzenli aralıklarla indirip çıkarır. ⇒ Moves the volume up and down at a steady rate.
+Sesi bir sinüsle çarpar. Çan ve robot sesleri verir. ⇒ Multiplies the sound by a sine wave. Makes bell and robot sounds.
+Notayı inceltir ya da kalınlaştırır. ⇒ Shifts the note up or down.
+Oda ya da salon yankısı ekler. ⇒ Adds the reverb of a room or hall.
+Hoparlör kabininin tınısını verir. Distortion’dan sonra koy. ⇒ Gives the tone of a speaker cabinet. Put it after distortion.
+Kendi yazdığın formülü sese uygular. ⇒ Applies your own formula to the sound.
+Germanyum: erken ve yumuşak kırpar, sıcak bir fuzz verir. Gerçeğinde ısıyla sesi değişir. ⇒ Germanium: clips early and softly for a warm fuzz. A real one changes with temperature.
+Güç katı içindir: hoparlör ya da büyük transistör sürer, pedal girişinde kazancı düşük kalır. ⇒ For power stages: drives a speaker or larger transistors; its gain is low for a pedal input.
+İç içe iki transistör: kazancı çok yüksek, açılması için yaklaşık 1.2 V ister. ⇒ Two transistors in one: very high gain, needs about 1.2 V to turn on.
+Yüksek kazançlı: uzun sustain ve yoğun fuzz. ⇒ High gain: long sustain and dense fuzz.
+Orta-yüksek kazançlı: çoğu pedal devresine uyar. ⇒ Medium-high gain: suits most pedal circuits.
+Düşük kazançlı: daha açık ve sakin kırpar. ⇒ Low gain: clips more openly and gently.
+PNP: eksi beslemeyle ya da ters yerleştirilerek kullanılır. ⇒ PNP: used with a negative supply or placed upside down.
+Yavaş: yüksek kazançta tizleri yuvarlar, bozulması yumuşak olur. ⇒ Slow: rounds off treble at high gain, so its distortion is soft.
+Orta hızda: overdrive devrelerinde doğal duyulur. ⇒ Medium speed: sounds natural in overdrive circuits.
+Hızlı: tizleri olduğu gibi geçirir, temiz ve net duyulur. ⇒ Fast: passes treble untouched, sounds clean and clear.
+Girişi gitarın sinyalini yormaz. ⇒ Its input does not load the guitar signal.
+Giriş direnci düşük; gitarı doğrudan bağlamak yerine önüne tampon koy. ⇒ Low input resistance; put a buffer in front instead of connecting the guitar directly.
+Çıkışı neredeyse besleme gerilimine kadar salınır, pilde daha çok pay bırakır. ⇒ Its output swings almost to the supply voltage, leaving more headroom on a battery.
+Gerçeğinde 9 V’a bağlama, yanar. ⇒ Do not connect a real one to 9 V; it burns out.
+Kazancı içeride sabittir ({0} dB). ⇒ Its gain is fixed inside ({0} dB).
+Kazancını iki dirençle sen belirlersin; en az 20 kat önerilir. ⇒ You set its gain with two resistors; at least 20 times is recommended.
+Köprü çıkışlıdır: hoparlörün iki ucu da amfiye gider, şaseye bağlanmaz. ⇒ Bridge output: both ends of the speaker go to the amp, not to ground.
+Az ısınır. Anahtarlama gürültüsü burada modellenmez. ⇒ Runs cool. Switching noise is not modeled here.
+Çok erken ve yumuşak kırpar. ⇒ Clips very early and softly.
+Erken ve belirgin kırpar, sesi kısar. ⇒ Clips early and clearly, and lowers the volume.
+Geç kırpar: daha gür, açık ve dinamik. ⇒ Clips late: louder, more open and dynamic.
+Ters yönde kendi geriliminde kırpar; geriliminin sabit kalması istenen yerlerde de kullanılır. ⇒ Clips at its own voltage in reverse; also used where a voltage must stay constant.
+Sert ve dengeli kırpar, distortion pedallarının standardı. ⇒ Clips hard and evenly, the standard for distortion pedals.
+Erken kırılır, 9 V’ta kolay ayarlanır. ⇒ Breaks up early, easy to bias at 9 V.
+Geniş salınıma dayanır, 9 V’ta ayarı zordur. ⇒ Handles large swings, hard to bias at 9 V.
+Çoğu 9 V tampon ve boost devresine uyar. ⇒ Suits most 9 V buffer and boost circuits.
+Küçük sinyal: boost ve kırpma için. ⇒ Small signal: for boost and clipping.
+Güç katı içindir, soğutucu ister. ⇒ For power stages, needs a heatsink.
+Yüksek kazançlı: preamp katında kolay bozulur. ⇒ High gain: distorts easily in a preamp stage.
+Orta kazançlı: daha geç ve yumuşak bozulur. ⇒ Medium gain: distorts later and more softly.
+Düşük kazançlı: temiz kalır, sürücü olarak iyidir. ⇒ Low gain: stays clean, good as a driver.
+Bant {0} MHz, hız {1} V/µs ⇒ Bandwidth {0} MHz, slew rate {1} V/µs
+Kazanç ⇒ Gain
+kat, ⇒ times,
+{0}tepe akım {1} A, önerilen besleme {2}{3} V ⇒ {0}peak current {1} A, recommended supply {2}{3} V
+{0}, akım kazancı (hFE) yaklaşık {1} ⇒ {0}, current gain (hFE) about {1}
+Idss {0} mA, kesim gerilimi {1} V ⇒ Idss {0} mA, cutoff voltage {1} V
+Açılma gerilimi {0} V ⇒ Threshold voltage {0} V
+{0} V, iç direnç yaklaşık {1} Ω ⇒ {0} V, internal resistance about {1} Ω
+En az {0} V giriş ister ⇒ Needs at least {0} V input
+<b>Tel</b> ⇒ <b>Wire</b>
+Bacakları birbirine bağlar. Bir bacaktan başlayıp öbürüne sürükle. ⇒ Connects pins. Start at one pin and drag to another.
+<b>Güç amfisi</b> ⇒ <b>Power amp</b>
+Hoparlörü süren entegre amfilerin hepsi burada: LM386 ailesi, TDA ve LM serileri, D sınıfı olanlar. ⇒ All the IC amps that drive a speaker are here: the LM386 family, the TDA and LM series, and the class D ones.
+Tıklayınca modeller açılır; istediğini seçip şemaya koy. ⇒ Click to open the models; pick one and place it on the schematic.
+{0} model var ⇒ {0} models
+
+[library]
+JRC4558 ve geri beslemede diyotlar: yumuşak overdrive ⇒ JRC4558 with diodes in the feedback: soft overdrive
+LM308 ve sert diyot kırpma: distortion ⇒ LM308 and hard diode clipping: distortion
+LM741 ve germanyum diyotlar ⇒ LM741 and germanium diodes
+İki transistörlü klasik fuzz ⇒ The classic two-transistor fuzz
+Dört transistör, uzun sustain (sadeleştirilmiş) ⇒ Four transistors, long sustain (simplified)
+AC128 germanyum, −9 V besleme ⇒ AC128 germanium, −9 V supply
+Temiz yükseltici, başlangıç için ideal ⇒ Clean booster, a good place to start
+9 V pilli küçük amfi, 8 Ω hoparlör ⇒ Small amp on a 9 V battery, 8 Ω speaker
+İki lamba katı, 250 V besleme ⇒ Two tube stages, 250 V supply
+CD4049 eviriciler, Red Llama tarzı ⇒ CD4049 inverters, Red Llama style
+Güç amfisi ve küçük kabin, ±14 V ⇒ Power amp and small cabinet, ±14 V
+12AX7, EL84, çıkış trafosu ve 1x12 kabin ⇒ 12AX7, EL84, output transformer and 1x12 cabinet
+Yalnızca giriş ve çıkış ⇒ Only an input and an output
+İki op-amp katı, yumuşak kırpma: ton açık kalır ⇒ Two op-amp stages, soft clipping: the tone stays open
+Sert diyot kırpma ve BASS, TREBLE ton katı ⇒ Hard diode clipping with a BASS, TREBLE tone stage
+Kırpılmış sesi temiz basla karıştırır ⇒ Blends the clipped sound with clean bass
+Tek BS170 ile parlak ve sıcak yükseltme ⇒ Bright, warm boost from a single BS170
+İki J201: lambaya benzer, tuşeye duyarlı sürüş ⇒ Two J201s: tube-like drive that responds to touch
+Germanyum diyotlu doğrultucu, bir oktav üstü çıkar ⇒ Germanium diode rectifier, sounds an octave up
+BIAS düğmesi sesi kısık pil gibi kesik kesik yapar ⇒ The BIAS knob makes it sputter like a dying battery
+500 mH bobin ve iki transistörle gerçek wah devresi ⇒ A real wah circuit with a 500 mH inductor and two transistors
+Baxandall ton katı: BASS ve TREBLE ±18 dB ⇒ Baxandall tone stage: BASS and TREBLE ±18 dB
+Üç 12AX7 katı, BASS, MID, TREBLE; ardına kabin koy ⇒ Three 12AX7 stages, BASS, MID, TREBLE; put a cabinet after it
+12AX7, ton katı, 6V6 çıkış lambası ve 1x12 kabin ⇒ 12AX7, tone stack, 6V6 output tube and 1x12 cabinet
+Ton katı, LM3886 ve 4x12 kabin ⇒ Tone stack, LM3886 and 4x12 cabinet
+Koyu tonlu gecikme ⇒ Dark-toned delay
+Oda ve salon yankısı ⇒ Room and hall reverb
+Geniş stereo dalgalanma ⇒ Wide stereo shimmer
+Jet sesi ⇒ Jet sound
+Altı kademeli ⇒ Six stages
+Ses dalgalanması ⇒ Pulsing volume
+Vuruş şiddetine göre açılan filtre ⇒ A filter that opens with picking strength
+Üstte fuzz, altta bir oktav ⇒ Fuzz on top, an octave below
+Lo-fi dijital bozulma ⇒ Lo-fi digital distortion
+Gürültü kapısı ve kompresör ⇒ Noise gate and compressor
+Hoparlör kabini; zincirin sonuna koy ⇒ Speaker cabinet; put it at the end of the chain
+Kendi hoparlör kaydını (.wav) yükle, iki mikrofonu karıştır ⇒ Load your own speaker recording (.wav), mix two microphones
+Freq düğmesini MIDI ayak pedalına bağla ⇒ Map the Freq knob to a MIDI foot pedal
+Kendi matematiğini yaz ⇒ Write your own math
+Blokları kendin diz ⇒ Arrange the blocks yourself
+Kabiniyle birlikte klasik rock amfisi ⇒ A classic rock amp with its cabinet
+Kapılı, sıkı baslı yüksek kazanç ⇒ Gated high gain with tight bass
+Arkası açık, parlak ve havadar kabin ⇒ Open-backed, bright and airy cabinet
+8 inçlik küçük amfi hoparlörü ⇒ A small 8 inch amp speaker
+Hafif dalgalanan, yıpranmış bant sesi ⇒ Worn tape sound with a slight wobble
+Tekrarlar soldan sağa sıçrar ⇒ Repeats bounce from left to right
+Rockabilly için tek ve kısa tekrar ⇒ A single short repeat for rockabilly
+Eski amfilerin yaylı yankısına yakın ⇒ Close to the spring reverb of old amps
+Parlak ve yoğun stüdyo plakası ⇒ A bright, dense studio plate
+Bir oktav üstten ışıldayan geniş yankı ⇒ Wide reverb that glows an octave up
+Çok uzun, karanlık bir uzay ⇒ A very long, dark space
+Org kabinlerinin dönen kornası ⇒ The spinning horn of organ cabinets
+Ses perdesini titretir ⇒ Wavers the pitch
+Nabız gibi atan 60’lar salınımı ⇒ The throbbing swirl of the 60s
+Altı teli on iki gibi duyurur ⇒ Makes six strings sound like twelve
+Sesi ritimli parçalara böler ⇒ Chops the sound into rhythmic slices
+Çaldığın notaya ikinci ses ekler, ilk ayar beşli ⇒ Adds a second voice to your note, a fifth by default
+Gitarı basa yaklaştırır ⇒ Brings the guitar close to a bass
+Ring modülatörle metalik, çan gibi sesler ⇒ Metallic, bell-like sounds from a ring modulator
+Gitarı analog synth gibi çaldırır ⇒ Makes the guitar play like an analog synth
+Ahizeden gelen dar ve cızırtılı ses ⇒ The narrow, crackly sound of a handset
+Her vuruşta başka yere sıçrayan filtre ⇒ A filter that jumps somewhere new on each beat
+Yedi bantlı, 100 Hz ile 6,4 kHz arası ⇒ Seven bands from 100 Hz to 6.4 kHz
+Tek bandı istediğin frekansa taşı ⇒ Move a single band to any frequency
+Çalmadığında hışırtıyı susturur ⇒ Silences the hiss when you are not playing
+Tepe noktalarını tavanda tutar ⇒ Holds the peaks at a ceiling
+Notanın kuyruğunu uzatan kompresör ⇒ A compressor that stretches the tail of the note
+Zincirin istediğin yerinde seviye ve yön ayarı ⇒ Level and pan anywhere in the chain
+Tek gitarı iki yana açar ⇒ Spreads one guitar to both sides
+Volume açıldıkça kırılan, vuruşta çöken eski küçük amfi ⇒ A small old amp that breaks up as you raise Volume and sags when you dig in
+Çan gibi parlak, kenarı hafif kırık ⇒ Bright as a bell with a little edge
+Geniş ve cam gibi temiz, yaylı yankılı ⇒ Wide, glassy clean with spring reverb
+Orta sesi öne çıkan, notayı uzatan solo amfisi ⇒ A lead amp with forward mids and long sustain
+Lambasız, yuvarlak ve temiz; chorus yalnız sağ hoparlörde ⇒ No tubes, round and clean; chorus only in the right speaker
+Kalın baslı, orta sesi çukur modern distortion ⇒ Modern distortion with thick bass and scooped mids
+Ağır, karanlık ve bulanık; tek düğme ⇒ Heavy, dark and fuzzy; one knob
+Elektro gitarı akustik gövdeye yaklaştırır ⇒ Brings an electric guitar close to an acoustic body
+Solda sıcak, sağda parlak ve hafif gecikmeli iki amfi; kulaklıkta çok geniş ⇒ Two amps, warm on the left, bright and slightly delayed on the right; very wide in headphones
+Çaldığın notaları kuyruklu piyanoyla çalar ⇒ Plays your notes on a grand piano
+Çaldığın notaları konser arpıyla çalar ⇒ Plays your notes on a concert harp
+Büyük bir kilisede söyleyen koro ⇒ A choir singing in a large church
+Borulu kilise orgu, uzun taş yankısıyla ⇒ A church pipe organ with a long stone reverb
+Altı enstrümanın karıştırıcısı: istediğini aç, birlikte çalsın ⇒ A mixer of six instruments: turn up the ones you want and they play together
+Çaldığın notaları solo kemanla, bir oktav yukarıdan çalar ⇒ Plays your notes on a solo violin, an octave up
+Kemandan daha koyu, sıcak sesli solo viyola ⇒ A solo viola, darker and warmer than the violin
+Kalın ve dolgun sesli solo çello ⇒ A solo cello with a deep, full voice
+Parlak sesli trompet, bir oktav yukarıdan çalar ⇒ A bright trumpet, playing one octave up
+Kalın ve yuvarlak sesli trombon ⇒ A deep, round trombone
+Soluklu, sıcak sesli saksofon ⇒ A warm, breathy saxophone
+
+[kilavuz]
+İlk kurulum ⇒ First setup
+Ses kartını bilgisayara, gitarı karta, kulaklığı kartın kulaklık çıkışına tak. ⇒ Plug your sound card into the computer, the guitar into the card, and your headphones into the card's headphone output.
+Üstteki ses kartı ışığı yeşil olmalı. Kırmızıysa ışığa tıkla ve "Yeniden tara" de. ⇒ The sound card light at the top should be green. If it is red, click it and press "Rescan".
+Işığa tıklayıp <b>Girişi ve çıkışı ses kartı yap</b> düğmesine bas. Birden çok kartın varsa Giriş kutusundan doğru kartı seç. ⇒ Click the light and press <b>Use the sound card for input and output</b>. If you have more than one card, pick the right one in the Input box.
+En sert vuruşunu çal. <b>Giriş</b> çubuğu kırmızıya dönüyorsa önce kartın üstündeki kazancı kıs. ⇒ Play your hardest stroke. If the <b>Input</b> bar turns red, first lower the gain on the card itself.
+<b>Çıkış</b> ayarını kısıktan başlatıp yavaşça aç. ⇒ Start with <b>Output</b> low and raise it slowly.
+Hoparlörle çalacaksan mikrofonu değil ses kartını giriş seçtiğinden emin ol; yoksa ses ötebilir. ⇒ If you play through speakers, make sure the input is the sound card and not the microphone; otherwise it can feed back.
+Seviyeleri ayarlama ⇒ Setting levels
+Ses soldan sağa akar: gitar, pedallar, çıkış. Her adımda seviye doğru olmalı. ⇒ Sound flows from left to right: guitar, pedals, output. The level should be right at every step.
+<b>Giriş:</b> En sert vuruşta çubuk dolmaya yaklaşsın ama kırmızı olmasın. ⇒ <b>Input:</b> On your hardest stroke the bar should come close to full but not turn red.
+<b>Pedalların VOLUME düğmesi:</b> Pedalı ayak anahtarıyla açıp kapat; gürlük yaklaşık aynı kalsın. ⇒ <b>VOLUME knobs on pedals:</b> Turn the pedal on and off with its foot switch; the loudness should stay about the same.
+<b>Pedal çıkış seviyesi:</b> VOLUME düğmesi yetmezse sağ panelden ayarla. ⇒ <b>Pedal output level:</b> If the VOLUME knob is not enough, set it in the right panel.
+<b>Çıkış:</b> Çubuk kırmızıya dönüyorsa kıs. Sınıra dayanan sesi program kendiliğinden bastırır, bu da vuruşları ezer. ⇒ <b>Output:</b> Lower it if the bar turns red. The program holds back sound that hits the limit, and that squashes your picking.
+Pedalları sıralama ⇒ Ordering pedals
+Alışılmış sıra şudur; kural değildir, denemekten çekinme. ⇒ This is the usual order. It is not a rule, so feel free to experiment.
+Preamp ya da amfi devresi ⇒ Preamp or amp circuit
+Kabin: 4x12 Cabinet ya da Cabinet IR ⇒ Cabinet: 4x12 Cabinet or Cabinet IR
+Delay, en sonda reverb ⇒ Delay, with reverb last
+Reverb ya da delay distortion'dan önce gelirse ses bulanır. Pedalı sürükleyerek ya da ◀ ▶ ile taşı. ⇒ Reverb or delay before distortion makes the sound muddy. Move a pedal by dragging it or with ◀ ▶.
+Devre tasarlama ⇒ Designing a circuit
+Bir parçanın ne işe yaradığını görmek için fareyi üstünde beklet. Soldaki sayıya tıklayınca o parçanın bütün modelleri açılır; şemada bir parça seçince modeli sağdaki listeden değiştirirsin. ⇒ Hold the mouse over a part to see what it does. Click the number on the left to open all its models; select a part on the schematic to change its model from the list on the right.
+"Pedal ekle" içinden hazır bir devre ya da "Araçlar" türündeki "Boş devre"yi seç. ⇒ In "Add pedal", choose a ready-made circuit, or "Empty circuit" under "Tools".
+Soldan parçayı seç, şemaya tıkla. R döndürür, F çevirir, Esc bırakır. ⇒ Pick a part on the left and click the schematic. R rotates, F flips, Esc cancels.
+Bir bacaktan başlayıp tel çek. Teller kesişse de nokta yoksa bağlı değildir. ⇒ Drag from a pin to draw a wire. Crossing wires are not connected unless there is a dot.
+Parçaya tıkla, değerini sağdan yaz: 4k7, 100n, 2u2 gibi. ⇒ Click a part and type its value on the right, such as 4k7, 100n or 2u2.
+Alttaki satır "Bağlantılar tamam" diyene kadar uyarıları düzelt. ⇒ Fix the warnings until the line at the bottom says "Connections OK".
+<b>Voltajlar</b> çalışma gerilimlerini, <b>Prob</b> seçtiğin noktanın dalgasını gösterir. Her potansiyometre pedalın üstünde düğme olur. ⇒ <b>Voltages</b> shows the operating voltages, and <b>Probe</b> shows the waveform at a point you choose. Every potentiometer becomes a knob on the pedal.
+Devrede sık yapılan hatalar ⇒ Common circuit mistakes
+<b>Bias yok:</b> Tek 9 V ile çalışan op-amp'ın artı girişi, beslemenin yarısına (4.5 V) dirençle bağlanmalı. Yoksa dalganın yarısı kesilir. ⇒ <b>No bias:</b> On a single 9 V supply, the positive input of an op-amp must go to half the supply (4.5 V) through a resistor. Otherwise half the wave is cut off.
+<b>Kuplaj kapasitörü yok:</b> Girişte ve çıkışta DC'yi kesen kapasitör olmalı. ⇒ <b>No coupling capacitor:</b> There must be a capacitor blocking DC at the input and the output.
+<b>Op-amp girişleri ters:</b> Geri besleme direnci çıkıştan eksi girişe gider. Artıya giderse çıkış beslemeye yapışır. ⇒ <b>Op-amp inputs swapped:</b> The feedback resistor goes from the output to the negative input. If it goes to the positive one, the output sticks to the supply.
+<b>Diyotlar aynı yönde:</b> Simetrik kırpma için iki diyot birbirine ters bağlanır. ⇒ <b>Diodes facing the same way:</b> For symmetrical clipping, connect the two diodes in opposite directions.
+<b>Hoparlör zayıf çıkışa bağlı:</b> TL072 gibi op-amp'lar hoparlör süremez; araya LM386 ya da TDA2030A koy. ⇒ <b>Speaker on a weak output:</b> Op-amps like the TL072 cannot drive a speaker; put an LM386 or TDA2030A in between.
+<b>Şase eksik:</b> Devrenin dönüş ucu mutlaka şaseye gitmeli. ⇒ <b>Missing ground:</b> The return side of the circuit must go to ground.
+Dijital efekt tasarlama ⇒ Designing a digital effect
+"Pedal ekle" içinden "Boş dijital efekt" seç. ⇒ In "Add pedal", choose "Empty digital effect".
+Soldan blok ekle; ses yukarıdan aşağıya akar. ⇒ Add blocks from the left; sound flows from top to bottom.
+Bir ayarı kendiliğinden oynatmak için yanındaki "sabit" listesinden LFO ya da vuruş seç. ⇒ To make a setting move by itself, choose an LFO or picking from the "fixed" list next to it.
+<b>düğme</b> dersen ayar pedalın üstünde görünür. ⇒ Press <b>knob</b> to show the setting on the pedal.
+Dalga şekillendiricide "çizim" seçip eğriyi elinle çizebilir, Formül bloğuna kendi matematiğini yazabilirsin. ⇒ In the Waveshaper you can choose "drawing" and draw the curve by hand, and in the Formula block you can write your own math.
+Pedalı seç, ortadaki <b>Görünüm</b> düğmesine bas. Yazı tipini, gövde rengini, düğmeleri ve yüz çizimini ayrı ayrı seçebilirsin. "Otomatik" bırakırsan kendi devrenin görünümü içindeki parçalara göre belirlenir: lambalı devre art deco, güç amfisi endüstriyel, transistörlü fuzz tombul bir yazıyla gelir. ⇒ Select the pedal and press <b>Appearance</b> in the middle. You can choose the font, body color, knobs and face art separately. If you leave it on "Automatic", the look of your own circuit follows its parts: a tube circuit gets art deco lettering, a power amp industrial, a transistor fuzz chubby.
+Amfiler geniş gövdeyle, kabinler hoparlörleriyle çizilir; <b>Gövde biçimi</b> ile değiştirebilirsin. Amfinin penceresinde devrendeki lambalar ve güç entegreleri görünür; devreye lamba ekledikçe pencereye de eklenir. ⇒ Amps are drawn with a wide body and cabinets with their speakers; you can change this with <b>Body shape</b>. The window of the amp shows the tubes and power ICs in your circuit; add tubes to the circuit and they appear in the window too.
+Koyu ve açık görünüm arasında sağ alttaki düğmeyle geçersin. ⇒ Switch between the dark and light theme with the button at the bottom right.
+Kabin ve IR ⇒ Cabinets and IR
+Distortion ya da amfi devresi kabinsiz cızırtılı ve ince duyulur. Zincire <b>4x12 Cabinet</b> ekle ya da WAV biçimindeki IR dosyanı pencereye sürükle. Devrenin içindeki hoparlör parçası yalnızca elektriksel yüktür; kabin sesi vermez. Bazı amfilerin altında kabin şeridi vardır: oklarla kabini değiştir, <b>Level</b> ile gürlüğünü ayarla. Şeritte kabin seçiliyse zincire ayrıca kabin koyma; ayrı kabin kullanacaksan şeridi <b>No Cabinet</b> yap. ⇒ Without a cabinet, distortion or an amp circuit sounds fizzy and thin. Add <b>4x12 Cabinet</b> to the chain or drop your own WAV IR file onto the window. The speaker part inside a circuit is only an electrical load; it does not give a cabinet sound. Some amps have a cabinet strip at the bottom: change the cabinet with the arrows and set its loudness with <b>Level</b>. If a cabinet is selected on the strip, do not add another one to the chain; to use a separate cabinet, set the strip to <b>No Cabinet</b>.
+A/B ve tolerans ⇒ A/B and tolerance
+B'ye bas, değişikliğini yap, T tuşuyla A ve B arasında geç. Gür olan hep daha iyi duyulur; karar vermeden önce <b>Seviyeleri eşitle</b> de. <b>Tolerans</b>, gerçek parçaların değeri saparsa tonun ne kadar değişeceğini gösterir. ⇒ Press B, make your change, and switch between A and B with the T key. The louder one always sounds better, so press <b>Match levels</b> before you decide. <b>Tolerance</b> shows how much the tone changes when real parts are off their values.
+Looper ve metronom ⇒ Looper and metronome
+Looper şeridini aç, <b>Kayda başla</b> de ya da L tuşuna bas. ⇒ Open the looper strip and press <b>Start recording</b> or the L key.
+Tekrar basınca döngü kapanır ve çalar; bir daha basınca üstüne kaydeder. ⇒ Press again to close the loop and play it; press once more to overdub.
+Ritme tam oturması için metronomu açıp "Döngüyü ölçüye hizala"yı işaretle. ⇒ For a loop that sits exactly in time, turn on the metronome and tick "Align loop to the bar".
+"Efektlerden önce" kuru gitarı döndürür, sen çalmadan devreyi değiştirip dinlersin. Döngü en fazla 60 saniyedir ve sesi durdurunca silinir. ⇒ "Before effects" loops the dry guitar, so you can change the circuit and listen without playing. A loop is 60 seconds at most and is cleared when you stop audio.
+Enstrümanlar ⇒ Instruments
+"Pedal ekle" içindeki <b>Enstrüman</b> türü, gitarda çaldığın notaları piyano, arp, koro, org, keman, viyola, çello, trompet, trombon ya da saksofonla yeniden çalar. <b>Orchestra</b> pedalında altı enstrüman var: düğmesini açtıkların birlikte çalar. Yaylılarda ve üflemelilerde <b>Vibrato</b> titreşimi ayarlar. <b>Guitar</b> düğmesi kendi gitarını da karıştırır, <b>Sustain</b> notayı uzatır. ⇒ The <b>Instrument</b> type in "Add pedal" plays your guitar notes again as piano, harp, choir, organ, violin, viola, cello, trumpet, trombone or saxophone. The <b>Orchestra</b> pedal has six instruments: the ones you turn up play together. On strings and winds, <b>Vibrato</b> sets the wavering. The <b>Guitar</b> knob mixes in your own guitar, and <b>Sustain</b> makes notes longer.
+Pedalı temiz gitarın geldiği yere koy; önünde distortion, delay ya da reverb olmasın. ⇒ Put the pedal where clean guitar arrives, with no distortion, delay or reverb before it.
+Arkasındaki 4x12 Cabinet ve distortion sesi boğar. Amfini de kullanacaksan çıkış sayısını 2 yap, amfi 1. çıkışta, enstrüman 2. çıkışta kalsın. ⇒ A 4x12 Cabinet or distortion after it dulls the sound. To use your amp as well, set the number of outputs to 2 and keep the amp on output 1 and the instrument on output 2.
+Notalar karışıyorsa telleri tek tek ve temiz çal, istemediğin telleri sustur. ⇒ If notes get mixed up, play the strings one by one and cleanly, and mute the strings you do not want.
+Hafif vuruşlar duyulmuyorsa Eşik ayarını düşür, kendi kendine nota çıkıyorsa yükselt. ⇒ If soft picking is not heard, lower Threshold; if notes appear by themselves, raise it.
+Nota yaklaşık 30 ile 60 ms gecikir, çünkü program önce notayı tanır; kalın teller en geç gelenlerdir. Buna ses kartının gecikmesi eklenir: ses kartını ASIO sürücüsüyle kullan, monitörden ya da Bluetooth'tan değil kartın kulaklık çıkışından dinle. Sık akorlarda bazı sesleri atlayabilir. Tel bükmeyi ve vibratoyu izlemez. ⇒ A note is late by about 30 to 60 ms, because the program has to recognize it first; the thick strings come last. The delay of the sound card is added to this: use the card with its ASIO driver, and listen from the card's headphone output, not from the monitor or Bluetooth. In dense chords it can miss some notes. It does not follow bends or vibrato.
+MIDI ve çıkışlar ⇒ MIDI and outputs
+<b>MIDI:</b> "Yeni eşleme öğret" de, ekranda düğmeye tıkla, sonra ayak pedalını oynat ya da klavyede tuşa bas. ⇒ <b>MIDI:</b> Press "Learn a new mapping", click a knob on the screen, then move the foot pedal or press a key on the keyboard.
+<b>Çıkış sayısı:</b> Zincirin sonundaki − ve + ile 1, 2 ya da 3 çıkış seç. Gitar o kadar kola ayrılır, hepsi aynı hoparlörden birlikte çalar. Pedalı üç yere koyabilirsin: ayrılmadan önce (bütün çıkışlara ortak), çıkışlardan birine ya da birleştikten sonraya (yine ortak). Örneğin önde compressor, 1. çıkışta distortion ve amfi, 2. çıkışta piyano, en sonda reverb. Seviyelerini ve yönlerini ayrı ayarla; <b>Sustur</b> birini kapatır, <b>Tek duy</b> yalnız onu çalar. Pedalları bir yerden ötekine sürükleyebilirsin. ⇒ <b>Number of outputs:</b> Use − and + at the end of the chain to choose 1, 2 or 3 outputs. The guitar splits into that many paths, and all of them play together from the same speaker. You can put a pedal in three places: before the split (shared by all outputs), on one of the outputs, or after they combine (shared again). For example, a compressor in front, distortion and amp on output 1, piano on output 2 and reverb at the end. Set their levels and pan separately; <b>Mute</b> silences one, <b>Solo</b> plays only that one. You can drag pedals from one place to another.
+Birleşince ses inceliyorsa "2. çıkışı ters çevir"i dene. ⇒ If the sound gets thin when they combine, try "Invert output 2".
+Gerçeğini yapma ⇒ Building a real one
+<b>Bunu yap</b> düğmesi malzeme listesini ve delikli plaket yerleşimini çıkarır. Lehimlemeden önce transistör bacaklarını veri sayfasından doğrula, besleme vermeden önce bağlantıları ölçü aletiyle kontrol et. 250 V'luk lamba devreleri öldürebilir. ⇒ The <b>Build it</b> button makes a parts list and a perfboard layout. Check the transistor pins against the datasheet before soldering, and check the connections with a meter before applying power. Tube circuits at 250 V can kill.
+Programda gürültü, ısınma, aşırı gerilimde yanma, trafo doyması ve op-amp'ların akım sınırı hesaba katılmaz; gerçek devre bu yüzden farklı davranabilir. ⇒ The program does not model noise, heating, burnout from overvoltage, transformer saturation or op-amp current limits, so a real circuit can behave differently.
+Kısayollar ⇒ Shortcuts
+T A/B, L looper, M metronom, W tel, R döndür, F çevir, Delete sil, Ctrl+Z geri al, Ctrl+Y yinele, Ctrl+C ve Ctrl+V kopyala yapıştır, Esc bırak, F1 kılavuz. Düğmelerde Shift ince ayar, çift tık varsayılan değerdir. ⇒ T A/B, L looper, M metronome, W wire, R rotate, F flip, Delete delete, Ctrl+Z undo, Ctrl+Y redo, Ctrl+C and Ctrl+V copy and paste, Esc cancel, F1 guide. On knobs, hold Shift for fine control and double-click for the default value.
+Temiz tonda bile cızırtılı, kırık ses ⇒ Crackly, broken sound even on a clean tone
+Giriş sinyali tavana çarpıyor. ⇒ The input signal is clipping.
+Programdaki Giriş ayarını 0 dB yap. Çubuk hâlâ kırmızı oluyorsa kartın üstündeki kazancı kıs; kartta oluşan bozulmayı programdan kısmak düzeltmez. ⇒ Set Input in the program to 0 dB. If the bar still turns red, lower the gain on the card; turning it down in the program does not fix clipping that happens in the card.
+Çıtırtı, tık tık ya da kesik kesik ses ⇒ Crackling, clicks or dropouts
+Bilgisayar sesi zamanında yetiştiremiyor. ⇒ The computer cannot deliver the audio in time.
+Üstteki işlemci yüzdesi %70'i geçiyorsa ağır pedalların Kalite ayarını 1x yap ya da kullanmadığın pedalı kapat. Yüzde düşükse ses kartı ışığına tıkla; ASIO'da tamponu Otomatik ya da 256 yap, Windows sürücüsünde gecikme modunu Normal'e al. Dizüstünü fişe tak, ses kartını USB çoklayıcı yerine doğrudan bilgisayara bağla. ⇒ If the CPU percentage at the bottom is over 70%, set Quality to 1x on heavy pedals or turn off pedals you do not use. If it is low, click the sound card light; with ASIO set the buffer to Automatic or 256, with the Windows driver set the latency mode to Normal. Plug your laptop into the mains, and connect the card straight to the computer instead of a USB hub.
+Çaldığım ses geç geliyor ⇒ What I play arrives late
+Tampon büyük ya da standart Windows sürücüsü kullanılıyor. ⇒ The buffer is large or the standard Windows driver is in use.
+Ses kartı ışığına tıklayıp ASIO sürücüsünü seç, tamponu Otomatik bırak; program en küçük rahat değeri kendisi bulur. ASIO yoksa WASAPI özel modu seç. Çıtırtı başlarsa bir basamak geri dön. Bluetooth kulaklık her zaman gecikir; kablolu kullan. ⇒ Click the sound card light, choose the ASIO driver and leave the buffer on Automatic; the program finds the smallest comfortable value itself. Without ASIO, choose WASAPI exclusive mode. If crackling starts, go back one step. Bluetooth headphones are always late; use wired ones.
+Hiç ses yok ⇒ No sound at all
+Giriş, çıkış ya da pedallardan biri sesi kesiyor. ⇒ The input, the output or one of the pedals is blocking the sound.
+Giriş çubuğu oynamıyorsa gitarın ses düğmesine, kabloya ve Kanal seçimine bak. Giriş oynuyor, çıkış oynamıyorsa pedalları tek tek kapat; ses gelince sorun son kapattığındadır. İkisi de oynuyorsa ses kartı ışığından Çıkış seçimini düzelt. Akort açıkken çıkış bilerek susturulur. ⇒ If the input bar does not move, check the guitar volume knob, the cable and the Channel setting. If the input moves but the output does not, turn off the pedals one by one; when the sound returns, the last one you turned off is the problem. If both move, correct the Output choice through the sound card light. The output is muted on purpose while the Tuner is on.
+Ötme, ıslık, giderek büyüyen ses ⇒ Squealing, whistling or a sound that keeps growing
+Hoparlörün sesi girişe dönüyor ya da kazanç çok yüksek. ⇒ The speaker sound is getting back into the input, or the gain is too high.
+Hemen Çıkış'ı kıs. Girişte dahili mikrofon değil ses kartın seçili olsun, kulaklık kullan. Delay'de Tekrar %100'ün üstündeyse ses kendi kendine büyür; düşür. ⇒ Turn Output down at once. Make sure the input is the sound card and not the built-in microphone, and use headphones. If Repeats on a Delay is above 100%, the sound grows by itself; lower it.
+Çalmazken hışırtı ya da vızıltı ⇒ Hiss or hum when not playing
+Yüksek kazanç, gitarın topladığı gürültüyü de büyütür. ⇒ High gain also amplifies the noise the guitar picks up.
+DRIVE ya da SUSTAIN düğmesini biraz kıs, zincirin başına Noise Gate koy. Vızıltı gitarı çevirince değişiyorsa tek bobinli manyetik topluyordur; ekrandan ve adaptörden uzaklaş. ⇒ Turn DRIVE or SUSTAIN down a little and put a Noise Gate at the start of the chain. If the hum changes when you turn the guitar, a single-coil pickup is catching it; move away from the screen and power adapter.
+Notalar kuyruğunda aniden kesiliyor ⇒ Notes cut off suddenly as they fade
+Noise Gate eşiği yüksek. ⇒ The Noise Gate threshold is too high.
+Noise Gate pedalında Eşik değerini düşür, Bırakma süresini uzat. ⇒ On the Noise Gate pedal, lower Threshold and lengthen Release.
+Sert vuruşta ses eziliyor, gürlük inip çıkıyor ⇒ Hard picking sounds squashed and the volume pumps
+Çıkış sınırlayıcısı çalışıyor. ⇒ The output limiter is working.
+Çıkış'ı ve son pedalların VOLUME düğmesini kıs; çıkış çubuğu kırmızı olmasın. ⇒ Lower Output and the VOLUME knobs of the last pedals; the output bar should not be red.
+Distortion arı vızıltısı gibi, ince ve tiz ⇒ Distortion sounds like a buzzing bee, thin and harsh
+Zincirde kabin yok. ⇒ There is no cabinet in the chain.
+Distortion ya da amfiden sonra 4x12 Cabinet veya Cabinet IR ekle, TONE düğmesini kıs. Cabinet IR'de High Cut'ı 6000 Hz dolayına indir. ⇒ Add 4x12 Cabinet or Cabinet IR after the distortion or amp, and turn TONE down. On Cabinet IR, lower High Cut to around 6000 Hz.
+Ses çamurlu, akorlar birbirine giriyor ⇒ Muddy sound, chords blur together
+Fazla kazanç, fazla bas ya da distortion'dan önce yankı var. ⇒ Too much gain, too much bass, or echo before the distortion.
+DRIVE'ı kıs, reverb ve delay'i distortion'dan sonraya taşı. Cabinet IR'de Alt kesim'i 80 ile 120 Hz arasına getir. ⇒ Turn DRIVE down and move reverb and delay after the distortion. On Cabinet IR, set Low cut between 80 and 120 Hz.
+İki distortion birlikte çok karışık ⇒ Two distortions together are a mess
+Kazançlar çarpılarak artıyor. ⇒ Their gains multiply.
+Birinin DRIVE'ını düşük, VOLUME'unu yüksek tut; onu yalnızca ötekini itmek için kullan. ⇒ Keep DRIVE low and VOLUME high on one of them; use it only to push the other.
+Kendi devremde ses yalnızca sert vuruşta çıkıyor ⇒ My own circuit only makes sound on hard picking
+Transistör ya da op-amp yanlış çalışma noktasında. ⇒ A transistor or op-amp is at the wrong operating point.
+Voltajlar'ı aç. Tek 9 V beslemede op-amp çıkışı 4.5 V dolayında olmalı. 0 V ya da 9 V'a yapışmışsa bias dirençlerini ve geri beslemeyi kontrol et. ⇒ Turn on Voltages. On a single 9 V supply the op-amp output should be around 4.5 V. If it is stuck at 0 V or 9 V, check the bias resistors and the feedback.
+"Devre kararsız hale geldi ve susturuldu" uyarısı ⇒ The warning "the circuit became unstable and was muted"
+Geri besleme yolu sonsuza büyüyen bir salınım üretiyor. ⇒ The feedback path creates an oscillation that keeps growing.
+Son yaptığın değişikliği geri al. Çıkışın op-amp'ın artı girişine dönmediğinden emin ol, geri besleme direncine paralel 47p gibi küçük bir kapasitör ekle. ⇒ Undo your last change. Make sure the output does not return to the positive input of the op-amp, and add a small capacitor such as 47p across the feedback resistor.
+Pilli devre boğuk ve kırık çalıyor ⇒ A battery circuit sounds dull and broken
+Pil dolu değil ya da güç amfisine yetmiyor. ⇒ The battery is not full, or it is not enough for the power amp.
+Pile tıkla, Doluluk ayarını yükselt. LM386'da hoparlör sürerken 9 V pil zorlanır; 6x AA dene. ⇒ Click the battery and raise Charge. A 9 V battery struggles when an LM386 drives a speaker; try 6x AA.
+Tiz notalarda metalik, sahte bir ses var ⇒ High notes have a metallic, false tone
+Yüksek kazançta örnekleme katlanması oluşuyor. ⇒ High gain is causing aliasing.
+O pedalın Kalite ayarını 4x yap. İşlemci yükü artar. ⇒ Set Quality to 4x on that pedal. It uses more CPU.
+Çıkışlar birlikte çalınca ses inceldi ⇒ The sound got thin when the outputs play together
+Çıkışların dalgaları birbirini götürüyor. ⇒ The waves of the outputs cancel each other.
+Çıkışların yanında "2. çıkışı ters çevir"i aç ya da kapat; dolgun olanı seç. ⇒ Turn "Invert output 2" next to the outputs on or off, and keep the fuller one.
+Piyano ya da koro yanlış nota çalıyor ⇒ The piano or choir plays wrong notes
+Akorda sesler üst üste biniyor ya da gitar sinyali temiz değil. ⇒ The notes of the chord overlap, or the guitar signal is not clean.
+Enstrüman pedalını zincirin başına al, telleri temiz ve biraz daha ayrık çal. Kendi kendine nota çıkıyorsa Eşik ayarını yükselt. ⇒ Move the instrument pedal to the start of the chain, and play the strings cleanly and a little more apart. If notes appear by themselves, raise Threshold.
+ASIO sürücüsü açılmıyor ⇒ The ASIO driver does not open
+Sürücü kurulu değil ya da kartı başka program tutuyor. ⇒ The driver is not installed, or another program is holding the card.
+Kartının ASIO sürücüsünün kurulu olduğundan emin ol, öteki müzik programlarını kapat, kartı çıkarıp tak. Olmazsa Sürücü'yü "Windows (standart)" yap. ⇒ Make sure the ASIO driver of your card is installed, close other music programs, then unplug the card and plug it back in. If that fails, set Driver to "Windows (standard)".
+Ses kapalı. Ölçüm için önce "Sesi başlat" de. ⇒ Audio is off. Press "Start audio" first to measure.
+Giriş son 20 saniyede tavana çarptı. Giriş ayarını ya da kartın üstündeki kazancı kıs. ⇒ The input clipped in the last 20 seconds. Lower Input or the gain on the card.
+Çıkış son 20 saniyede sınıra dayandı. Çıkış'ı ya da pedalların VOLUME düğmesini kıs. ⇒ The output hit the limit in the last 20 seconds. Lower Output or the VOLUME knobs on the pedals.
+İşlemci yükü %{0}. Çıtırtı duyarsan ağır pedalların Kalite ayarını 1x yap. ⇒ CPU load is {0}%. If you hear crackling, set Quality to 1x on heavy pedals.
+Ses yedek motorla çalışıyor; çıtırtı ve gecikme artabilir. ⇒ Audio is running on the fallback engine; crackling and latency may increase.
+Girişten ses gelmiyor. Gitarın ses düğmesine, kabloya ve Kanal seçimine bak. ⇒ No sound is coming in. Check the guitar volume knob, the cable and the Channel setting.
+Akort açık, bu yüzden çıkış susturuldu. ⇒ The Tuner is on, so the output is muted.
+Seviyeler ve işlemci yükü iyi görünüyor. ⇒ Levels and CPU load look good.
+<b>Neden:</b> {0} ⇒ <b>Cause:</b> {0}
+<b>Çözüm:</b> {0} ⇒ <b>Fix:</b> {0}
+Ses bozuluyorsa ⇒ If the sound breaks up
+<b>Şu anki durum</b>{0} ⇒ <b>Right now</b>{0}
+Duyduğuna en çok benzeyen satıra tıkla. ⇒ Click the line closest to what you hear.
+Kullanım kılavuzu ⇒ User guide
+Ara: çıtırtı, gecikme… ⇒ Search: crackle, latency…
+Kılavuzda ara ⇒ Search the guide
+Ses sorunları ⇒ Sound problems
+Bulunamadı. Daha kısa bir kelime dene. ⇒ Nothing found. Try a shorter word.
+Gitar amfisini USB ile bağlayınca pedalların sesi amfinin tonuyla karışıyor ⇒ With a guitar amp on USB, the pedals mix with the tone of the amp
+Çoğu USB'li amfi bilgisayara dört ses birden yollar; ilk ikisi amfinin işlenmiş sesidir. ⇒ Most amps with USB send four signals to the computer at once; the first two are its processed sound.
+Ses kartı penceresinde adında "temiz gitar" yazan girişi seç. Yazmıyorsa 3. ve 4. girişi dene. Bu girişler görünmüyorsa amfinin USB ses sürücüsü kurulu değildir. Yalnız işlenmiş ses yollayan amfide temiz kanalı kullan. Vızıltı olursa örnekleme hızını 48 kHz yap. ⇒ In the Sound card window, choose the input marked "clean guitar". If none is marked, try inputs 3 and 4. If those inputs are not there, the USB audio driver of the amp is not installed. On an amp that only sends processed sound, use its clean channel. If you hear a buzz, set the sample rate to 48 kHz.
+
+[surumler]
+Dil / Language ⇒ =
+Türkçe ⇒ =
+Dil seçimi burada saklanamıyor. ⇒ The language choice cannot be saved here.
+Trompet, trombon ve saksofon ⇒ Trumpet, trombone and saxophone
+Trumpet, Trombone ve Saxophone pedalları geldi. Üçünün de kendi sesi ve kendi yüzü var. Hazır pedal sayısı 89 oldu. ⇒ Added the Trumpet, Trombone and Saxophone pedals. Each has its own sound and its own face. There are now 89 ready-made pedals.
+Nota tanıma daha çok gitar sesiyle yeniden eğitildi; hızlı çalışta yanlış nota azaldı. ⇒ Note recognition was retrained with more guitar sounds; there are fewer wrong notes in fast playing.
+Enstrümanlar daha hızlı ⇒ Faster instruments
+Enstrüman pedalları notaları çok daha çabuk tanır; birlikte ve art arda çalınan notalar zamanında duyulur. ⇒ Instrument pedals recognize notes much sooner; notes played together or one after another sound on time.
+Koro, yaylılar, keman, viyola ve çello daha çabuk başlar. ⇒ Choir, strings, violin, viola and cello start sooner.
+Ses kartı program açıldıktan sonra takılınca da ASIO sürücüsü listeye gelir. Gelmezse Ses kartı penceresi nedenini yazar. ⇒ The ASIO driver now appears in the list even when the sound card is plugged in after the program starts. If it does not, the Sound card window says why.
+ASIO ile çalarken kısa bir takılmadan sonra gecikme artmış kalmaz. ⇒ With ASIO, latency no longer stays higher after a short stall.
+Bir, iki ya da üç çıkış ⇒ One, two or three outputs
+Çıkış sayısını eksi ve artı düğmeleriyle 1 ile 3 arasında değiştirebilirsin. ⇒ You can change the number of outputs from 1 to 3 with the minus and plus buttons.
+Ses ayrılmadan önceye pedal koyabilirsin; bu pedal bütün çıkışlara ortak olur. ⇒ You can put a pedal before the split; it is shared by all outputs.
+Her çıkışa ayrı pedal, çıkışlar birleştikten sonraya da ortak pedal koyabilirsin. ⇒ You can put separate pedals on each output, and shared pedals after the outputs combine.
+Çıkış sayısını azaltınca pedalların silinmez, kapatılıp önceki çıkışa taşınır. ⇒ When you lower the number of outputs, your pedals are not deleted; they are switched off and moved to the previous output.
+İngilizce seçeneği ⇒ English option
+Program artık İngilizce de kullanılabilir: Ayarlar, Genel, Dil. Menüler, parça açıklamaları, kılavuz ve bu notlar da çevrilir. Kayıtlı pedalların değişmez. ⇒ The program can now be used in English too: Settings, General, Language. Menus, part descriptions, the guide and these notes are translated. Your saved pedals do not change.
+Enstrüman pedallarında ayak düğmesi ve ışığı ortalandı. ⇒ The foot switch and its light are now centered on the instrument pedals.
+Orchestra pedalı kırmızı perdeli, oval sahneli ve spot ışıklı yeni bir yüz aldı. ⇒ The Orchestra pedal has a new face with a red curtain, an oval stage and a spotlight.
+26 Aralık 2026 ⇒ 26 December 2026
+25 Aralık 2026 ⇒ 25 December 2026
+Keman, viyola, çello ve yeni enstrüman yüzleri ⇒ Violin, viola, cello and new instrument faces
+Violin, Viola ve Cello pedalları geldi. Üçünün de sesi ayrı, titreşimi Vibrato düğmesiyle ayarlanır. Hazır pedal sayısı 86 oldu. ⇒ Added the Violin, Viola and Cello pedals. Each has its own sound, and the Vibrato knob sets its wavering. There are now 86 ready-made pedals.
+Sekiz enstrüman pedalının her biri kendi enstrümanını gösteren yeni bir yüz aldı. ⇒ Each of the eight instrument pedals has a new face showing its own instrument.
+Angel Strings listeden kalktı; kayıtlı olanlar çalışmaya devam eder. ⇒ Angel Strings was removed from the list; saved ones keep working.
+Gitardan piyano, arp ve koro ⇒ Piano, harp and choir from your guitar
+Yeni "Enstrüman" türü: Grand Piano, Concert Harp, Heavenly Choir, Cathedral Organ, Angel Strings ve Orchestra. Gitarda çaldığın notaları ve akorları bu enstrümanlarla çalar. Hazır pedal sayısı 84 oldu. ⇒ New "Instrument" type: Grand Piano, Concert Harp, Heavenly Choir, Cathedral Organ, Angel Strings and Orchestra. They play the notes and chords from your guitar. There are now 84 ready-made pedals.
+Orchestra pedalında altı enstrümanı istediğin oranda karıştırabilirsin. ⇒ On the Orchestra pedal you can mix six instruments in any proportion.
+"İki çıkışa ayır" düğmesi gitarı iki ayrı çıkışa böler, ikisi aynı hoparlörden çalar. Çıkışları ayrı ayrı susturabilir ya da tek başına dinleyebilirsin. ⇒ The "Split in two outputs" button splits the guitar into two outputs that play from the same speaker. You can mute or solo each one.
+Bütün pedallar, düğmeler, ayak butonları ve ışıklar amfiler gibi düz (2D) çiziliyor; parlama ve gölgeler kalktı. ⇒ All pedals, knobs, foot switches and lights are drawn flat (2D) like the amps; glows and shadows are gone.
+Üstteki beyaz çubuğun sağ ucunda sürüm numarası yazıyor. Tıklayınca güncelleme notları açılıyor. ⇒ The version number is at the right end of the white bar at the top. Click it to open the release notes.
+Ayarlar ve güncelleme notları ⇒ Settings and release notes
+Üst çubuğa Ayarlar düğmesi geldi: görünüm, ses kartı ve MIDI ayarlarına buradan da ulaşılır. ⇒ Added a Settings button to the top bar, with theme, sound card and MIDI settings.
+İlk sürümden bugüne bütün güncelleme notları Ayarlar'da duruyor. ⇒ All release notes since the first version are in Settings.
+18 amfinin yeni görünümü ⇒ A new look for 18 amps
+18 amfinin her biri kendine özgü bir ön yüz aldı. ⇒ Each of the 18 amps has its own front panel.
+Dokuz amfinin altındaki şerit kabini değiştirir, Level düğmesi gürlüğünü ayarlar. ⇒ The strip at the bottom of nine amps changes the cabinet, and its Level knob sets the loudness.
+Pedal, amfi ve kabinlerin üstündeki yazılar İngilizce oldu: Gain, Volume, Treble gibi. Kendi pedallarına verdiğin adlar değişmez. ⇒ The lettering on pedals, amps and cabinets is now in English, such as Gain, Volume and Treble. The names you gave your own pedals stay the same.
+Kayıtlı zincirler aynı sesle açılır. ⇒ Saved chains open with the same sound.
+Dokuz yeni amfi sesi ⇒ Nine new amp sounds
+Tweed Combo, Class A Combo, Twin Clean, Hot Rod Lead, Jazz Amp, Rectifier Head, Doom Stack, Acoustic Amp ve Stereo Amp eklendi. Hazır pedal sayısı 78 oldu. ⇒ Added Tweed Combo, Class A Combo, Twin Clean, Hot Rod Lead, Jazz Amp, Rectifier Head, Doom Stack, Acoustic Amp and Stereo Amp. There are now 78 ready-made pedals.
+Altı yeni kabin sesi geldi. ⇒ Added six new cabinet sounds.
+İngilizce pedal adları ⇒ English pedal names
+Bütün hazır pedal, amfi ve kabinler orijinal ya da yaygın İngilizce adını aldı. ⇒ All ready-made pedals, amps and cabinets now have their original or common English names.
+Eski Türkçe adla arama da çalışır. ⇒ Searching by the old Turkish name also works.
+41 yeni pedal ⇒ 41 new pedals
+Hazır pedal sayısı 69 oldu. ⇒ There are now 69 ready-made pedals.
+Amfiler büyüdü, kabinlerde hoparlörler göründü. ⇒ Amps are larger, and cabinets show their speakers.
+"Pedal ekle" penceresine tür düğmeleri ve arama geldi. ⇒ Added type buttons and search to the "Add pedal" window.
+Yerinde güncelleme ⇒ Updating in place
+Kurulum, programın kurulu olduğu klasörü bulur ve orada günceller. ⇒ The installer finds the folder where the program is installed and updates it there.
+Kayma düzeltmeleri ⇒ Alignment fixes
+Yazı ve düğme kaymaları düzeltildi. ⇒ Fixed misaligned text and buttons.
+Güç amfileri tek başlıkta toplandı. ⇒ Power amps are now under one heading.
+Daha çok parça ve açıklamalar ⇒ More parts and descriptions
+Yeni transistör, op-amp ve güç amfisi modelleriyle parça modeli sayısı 492 oldu. ⇒ New transistor, op-amp and power amp models bring the number of part models to 492.
+Fareyle bir parçanın üstüne gelince açıklaması açılır. ⇒ Hover over a part with the mouse to see its description.
+Sade bağlantı çizgisi ⇒ A plain connection line
+Pedalların arasındaki kabloların yerine düz bir çizgi geldi. ⇒ A flat line replaced the cables between pedals.
+Yeni tasarım ⇒ New design
+Program koyu ve sade bir görünüm aldı. ⇒ The program has a dark, plain look.
+Her pedalın kendi yazı tipi, düğmesi ve çizimi oldu. ⇒ Every pedal has its own font, knobs and artwork.
+Kendi pedalının yüzünü değiştirebileceğin "Görünüm" penceresi geldi. ⇒ Added an "Appearance" window where you can change the face of your own pedal.
+Kullanım kılavuzu ⇒ User guide
+F1 ile açılan kılavuz ve ses sorunlarının çözümleri eklendi. ⇒ Added a guide that opens with F1, and fixes for sound problems.
+Ses kartı ışığı ve sekiz yeni özellik ⇒ Sound card light and eight new features
+Ses kartının bağlı olup olmadığını gösteren ışık ve ses kartı ayarları geldi. ⇒ Added a light that shows whether the sound card is connected, and sound card settings.
+Looper ve metronom, MIDI ile ayak kontrolü, paralel yol eklendi. ⇒ Added a looper and metronome, MIDI foot control and a parallel path.
+Kabin sesi (IR) yükleme, A/B karşılaştırma ve parça toleransı eklendi. ⇒ Added cabinet (IR) loading, A/B comparison and part tolerance.
+Malzeme listesi ve delikli plaket yerleşimi eklendi. ⇒ Added a parts list and perfboard layout.
+Daha düşük gecikme için ASIO desteği eklendi. ⇒ Added ASIO support for lower latency.
+261 parça modeli ⇒ 261 part models
+Op-amp, güç amfisi, pil, lamba, hoparlör, trafo ve başka parçalar eklendi. ⇒ Added op-amps, power amps, batteries, tubes, speakers, transformers and other parts.
+İlk sürüm ⇒ First version
+Devre çizerek ya da dijital blokları dizerek efekt tasarlama. ⇒ Design effects by drawing circuits or arranging digital blocks.
+Canlı gitar girişi, osiloskop, spektrum ve frekans yanıtı grafikleri. ⇒ Live guitar input, with oscilloscope, spectrum and frequency response graphs.
+Tarayıcı gerektirmeyen Windows programı. ⇒ A Windows program that needs no browser.
+Genel ⇒ General
+Görünüm ⇒ Theme
+Koyu ⇒ Dark
+Açık ⇒ Light
+Ses kartı ayarlarını aç ⇒ Open sound card settings
+MIDI ayarlarını aç ⇒ Open MIDI settings
+Sürüm ⇒ Version
+Bu sürümde neler var? ⇒ What is new in this version?
+Program kendini günceller ⇒ The program updates itself
+31 Aralık 2026 ⇒ 31 December 2026
+Yeni sürüm çıkınca program haber verir. Ayarlar, Genel bölümündeki Güncelle düğmesi yeni sürümü indirir, kurar ve programı yeniden açar. Pedalların ve ayarların korunur. ⇒ The program tells you when a new version is out. The Update button in Settings, General downloads it, installs it and reopens the program. Your pedals and settings are kept.
+Açılışta denetleme aynı yerden kapatılabilir. ⇒ You can turn off the check at startup in the same place.
+Programın adı Pedal Workshop oldu. Kaynak kodu GitHub'da herkese açık. ⇒ The program is now called Pedal Workshop. Its source code is public on GitHub.
+Denetleniyor… ⇒ Checking…
+En yeni sürümü kullanıyorsun. ⇒ You have the latest version.
+Yeni sürüm var: {0} ⇒ New version available: {0}
+Yeni sürüm: {0} ⇒ New version: {0}
+Yeni sürüm var: {0}. Ayarlar'dan güncelleyebilirsin. ⇒ New version available: {0}. You can update from Settings.
+İndiriliyor: %{0} ⇒ Downloading: {0}%
+Kuruluyor. Program birazdan yeniden açılacak. ⇒ Installing. The program will reopen shortly.
+Güncellemeye ulaşılamadı. İnternet bağlantını denetleyip yeniden dene. ⇒ Could not reach the update. Check your internet connection and try again.
+Güncelleme ⇒ Updates
+Şimdi denetle ⇒ Check now
+Güncelle ⇒ Update
+Açılışta denetle ⇒ Check at startup
+<small class="simdi">Bu sürüm</small> ⇒ <small class="simdi">This version</small>
+Daha hafif, daha hızlı, daha doğru notalar ⇒ Lighter, faster, more accurate notes
+Devre pedalları işlemciyi çok daha az yorar: lambalı amfilerde yük yaklaşık yarıya, Big Muff'ta üçte ikiye indi. Sesleri değişmedi. ⇒ Circuit pedals use much less CPU: about half as much on tube amps and two thirds on the Big Muff. Their sound is unchanged.
+Ses kartı penceresine Otomatik tampon geldi. ASIO'da 64 ile başlar; ses takılırsa çalmayı kesmeden tamponu kendisi büyütür. ⇒ The Sound card window now has an Automatic buffer. With ASIO it starts at 64 and grows by itself if the sound stutters, without interrupting your playing.
+Enstrüman pedallarının nota tanıması yenilendi: çalışın gidişini izler ve gerçek elektro gitar kayıtlarıyla eğitildi. Aynı notaya üst üste vurunca vuruşların çoğu artık duyulur, notalar biraz daha erken gelir, fazladan notalar azaldı. ⇒ Note recognition in the instrument pedals is new: it follows your playing over time and was trained with real electric guitar recordings. When you strike the same note repeatedly most strikes are now heard, notes arrive a little sooner, and there are fewer extra notes.
+Enstrümanlar yeniden çalıyor ⇒ Instruments play again
+Windows (standart) sürücüsüyle çalışırken enstrüman pedalları ses vermiyor, gitarı olduğu gibi geçiriyordu. Düzeltildi. ⇒ With the Windows (standard) driver, instrument pedals made no sound and just passed the guitar through. Fixed.
+1.15.0 açılışta ASIO sürücülerini aramıyordu, bu yüzden Sürücü kutusu kayboluyordu. Artık açılışta aranır ve son seçtiğin sürücü kendiliğinden seçilir. ⇒ Version 1.15.0 did not look for ASIO drivers at startup, so the Driver box was missing. It now looks again and selects your last driver by itself.
+Bütün ses kartlarıyla çalışır ⇒ Works with all sound cards
+Takılan ses kartı kendiliğinden tanınır; Windows'un ya da ASIO'nun gösterdiği her kart seçilebilir. ⇒ A connected sound card is recognized automatically; any card shown by Windows or ASIO can be chosen.
+Gitarın takılı olduğu giriş seçilebilir. İkiden çok çıkışı olan kartta çıkış çifti de seçilir. ⇒ You can choose the input the guitar is plugged into. On a card with more than two outputs you can also choose the output pair.
+USB'li gitar amfileri ve gitar işlemcileri de ses kartı olarak kullanılabilir. Giriş listesinde temiz gitar kanalı yazar ve çoğunda kendiliğinden seçilir. ⇒ Guitar amps and guitar processors with USB can be used as a sound card as well. The input list marks the clean guitar channel, and on most of them it is selected automatically.
+Örnekleme hızı seçimi geldi. Otomatik çoğu kart için en iyisidir; 88,2 ve 96 kHz işlemciyi yaklaşık iki kat yorar. ⇒ You can now choose the sample rate. Automatic is best for most cards; 88.2 and 96 kHz use about twice as much CPU.
+Kart seçilen tampon boyunu kabul etmezse program bir büyüğünü kendisi dener. ⇒ If the card does not accept the selected buffer size, the program tries the next larger one by itself.
+29 Aralık 2026 ⇒ 29 December 2026
+WASAPI özel mod ve JACK ⇒ WASAPI exclusive mode and JACK
+Sürücü listesine WASAPI özel mod geldi. ASIO sürücüsü olmayan kartlarda gecikmeyi azaltır, ayrıca bir şey kurmak gerekmez. Çalarken öteki programların sesi o karttan çıkmaz. ⇒ WASAPI exclusive mode was added to the Driver list. It lowers the delay on cards without an ASIO driver, and nothing needs to be installed. While you play, other programs cannot use that card.
+Bilgisayarda JACK kuruluysa listede o da çıkar; sesi başka programlara, örneğin bir kayıt programına taşır. ⇒ If JACK is installed on the computer, it appears in the list as well; it carries the sound to other programs, such as a recording program.
+Kartın ASIO sürücüsü varsa en iyisi yine odur. ⇒ If your card has an ASIO driver, that is still the best choice.
+ASIO sürücüsü yeniden listede ⇒ The ASIO driver is back in the list
+1.18.0'da WASAPI taraması ASIO'yu engelliyor, ASIO sürücüsü Sürücü listesinden kayboluyordu. Düzeltildi; artık bir sürücü yolu bozulsa da öbürleri listede kalır. ⇒ In 1.18.0 the WASAPI scan blocked ASIO, and the ASIO driver disappeared from the Driver list. This is fixed; if one driver type fails now, the others stay in the list.
+Sürücü hataları bilgisayarındaki bir günlük dosyasına yazılır. Dosya hiçbir yere gönderilmez. ⇒ Driver errors are written to a log file on your computer. The file is not sent anywhere.

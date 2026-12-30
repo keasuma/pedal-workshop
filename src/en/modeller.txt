@@ -1,0 +1,199 @@
+# Model açıklamaları kalıp kalıp çevrilir: uzun kalıp önce uygulanır
+2N3904’ün düşük kazançlısı ⇒ A lower-gain 2N3904
+2SC1815’in küçük kılıflısı ⇒ A 2SC1815 in a smaller package
+2N7000’in yüzey montajı ⇒ surface-mount 2N7000
+LM4562’nin ±22 V’luk sürümü ⇒ The ±22 V version of the LM4562
+LM386’nın 1 W’lık, 18 V’a kadar çalışan sürümü ⇒ A 1 W version of the LM386 that runs up to 18 V
+LM13700’ün önceki sürümü ⇒ Predecessor of the LM13700
+JRC yapımı 386, cep amfilerinde yaygın ⇒ 386 made by JRC, common in pocket amps
+Samsung/Fairchild yapımı 386 ⇒ 386 made by Samsung/Fairchild
+Güç amfisi, kazanç 20 (1-8 arası 10µ ile 200) ⇒ Power amp, gain 20 (200 with 10µ across 1-8)
+Raydan raya, 12 V’a kadar ⇒ Rail to rail, up to 12 V
+Artıyı eksiye çevirir (şarj pompası) ⇒ Converts positive to negative (charge pump)
+Artıyı eksiye çevirir, pedallarda yaygın ⇒ Converts positive to negative, common in pedals
+JFET girişli, pedalların standardı ⇒ JFET input, the standard in pedals
+Yüksek iç direnç, fuzz için aranan pil ⇒ High internal resistance, sought after for fuzz
+Pedalların standart pili ⇒ The standard battery for pedals
+Yalıtım, toprak döngüsü kesme ⇒ Isolation, breaks ground loops
+Yüksek enerjili ⇒ High energy
+NPN germanyum güç, AD162 eşi ⇒ NPN germanium power, pairs with AD162
+PNP germanyum güç, AD161 eşi ⇒ PNP germanium power, pairs with AD161
+LM358 benzeri ⇒ Like the LM358
+LM324 benzeri ⇒ Like the LM324
+NE5532 benzeri ⇒ Like the NE5532
+2N3819 benzeri ⇒ like the 2N3819
+Yeni nesil TL072 ⇒ New-generation TL072
+Hızlı ve sessiz TL072 ⇒ Fast and quiet TL072
+Tube Screamer klasiği ⇒ the Tube Screamer classic
+RAT klasiği ⇒ The RAT classic
+Texas 4558 ⇒ Texas 4558
+4558 akrabası ⇒ Relative of the 4558
+4558 ailesi ⇒ 4558 family
+hızlı 4558 ⇒ a fast 4558
+Düşük gürültülü 4558 ailesi ⇒ Low-noise 4558 family
+Kulaklık sürebilir ⇒ Can drive headphones
+Stüdyo klasiği ⇒ Studio classic
+Stüdyo kulaklığı ⇒ Studio headphones
+ilk Big Muff devreleri ⇒ early Big Muff circuits
+eski Amerikan pedalları ⇒ old American pedals
+eski Avrupa devreleri ⇒ old European circuits
+eski pedal ve amfi devreleri ⇒ old pedal and amp circuits
+bazı Univibe ve Big Muff sürümleri ⇒ some Univibe and Big Muff versions
+Japon ses devreleri ⇒ Japanese audio circuits
+Japon genel amaçlı ⇒ Japanese general purpose
+eski Japon fuzz ⇒ old Japanese fuzz
+Japon fuzz ⇒ Japanese fuzz
+Japon pedalları ⇒ Japanese pedals
+Sovyet klasiği ⇒ Soviet classic
+Sovyet germanyumu ⇒ Soviet germanium
+Sovyet ⇒ Soviet
+ABD ⇒ USA
+fuzz klasiği ⇒ fuzz classic
+eski fuzz ⇒ old fuzz
+silisyum Fuzz Face ⇒ silicon Fuzz Face
+Silisyum ⇒ Silicon
+germanyum güç ⇒ germanium power
+Germanyum ⇒ Germanium
+germanyum ⇒ germanium
+Güç doğrultucu ⇒ Power rectifier
+Hızlı doğrultucu ⇒ Fast rectifier
+Doğrultucu ⇒ Rectifier
+yumuşak kırpma ⇒ soft clipping
+küçük sinyal ⇒ small signal
+açık ve gür ⇒ open and loud
+çok gür ⇒ very loud
+ters kırılma ⇒ reverse breakdown
+genel amaçlı ⇒ general purpose
+çok yüksek kazanç ⇒ very high gain
+yüksek kazanç ⇒ high gain
+çok düşük gürültü ⇒ very low noise
+Çok düşük gürültü ⇒ Very low noise
+çok düşük bozulma ⇒ very low distortion
+Çok düşük bozulma ⇒ Very low distortion
+Düşük bozulma ⇒ Low distortion
+çok düşük akım ⇒ very low current
+düşük akım ⇒ low current
+düşük gürültü ⇒ low noise
+Düşük gürültü ⇒ Low noise
+düşük eşik ⇒ low threshold
+düşük güç ⇒ low power
+Düşük güç ⇒ Low power
+düşük düşümlü ⇒ low dropout
+yüksek empedans ⇒ high impedance
+yüksek çıkış akımı ⇒ high output current
+ucuz ve yaygın ⇒ cheap and common
+uygun fiyatlı ⇒ affordable
+yüzey montaj ⇒ surface mount
+metal kılıf ⇒ metal package
+hi-fi güç sürücü ⇒ hi-fi power driver
+güç sürücü ⇒ power driver
+hi-fi sürücü ⇒ hi-fi driver
+reverb sürücü ⇒ reverb driver
+hi-fi güç ⇒ hi-fi power
+Darlington güç ⇒ Darlington power
+yanal ⇒ lateral
+RAT tamponu ⇒ RAT buffer
+OCD kırpma ⇒ OCD clipping
+radyo ve preamp ⇒ radio and preamp
+daha yumuşak 12AX7 ⇒ a softer 12AX7
+tweed amfiler ⇒ tweed amps
+Güç triyodu ⇒ Power triode
+Vox tınısı ⇒ Vox tone
+Marshall tınısı ⇒ Marshall tone
+Küçük Fender tınısı ⇒ Small Fender tone
+Büyük Fender tınısı ⇒ Big Fender tone
+Hi-fi ve bas amfi ⇒ Hi-fi and bass amps
+Bas amfi ⇒ Bass amps
+Preamp pentodu ⇒ Preamp pentode
+pil dostu ⇒ battery friendly
+ses için ⇒ for audio
+Ses için ⇒ For audio
+JFET girişli ⇒ JFET input
+MOSFET girişli ⇒ MOSFET input
+CMOS girişli ⇒ CMOS input
+raydan raya çıkış ⇒ rail-to-rail output
+Raydan raya çıkış ⇒ Rail-to-rail output
+raydan raya ⇒ rail to rail
+Raydan raya ⇒ Rail to rail
+tek besleme ⇒ single supply
+Tek besleme ⇒ Single supply
+en fazla ⇒ max
+geniş sıcaklık ⇒ wide temperature range
+dıştan kompanzasyonlu ⇒ externally compensated
+741 dönemi ⇒ 741 era
+İkili 741 ⇒ Dual 741
+Dörtlü 741 ⇒ Quad 741
+İkili LM3886 ⇒ Dual LM3886
+İkili ⇒ Dual
+ikili ⇒ dual
+Dörtlü ⇒ Quad
+dörtlü ⇒ quad
+tekli ⇒ single
+üst sınıf ⇒ high end
+Çok hızlı ⇒ Very fast
+çok hızlı ⇒ very fast
+Aşırı hızlı ⇒ Extremely fast
+daha hızlı ⇒ faster
+hızlı ⇒ fast
+çok yavaş ⇒ very slow
+yavaş bırakma ⇒ slow release
+yavaş ⇒ slow
+Hassas ⇒ Precise
+hassas ⇒ precise
+Eski ⇒ Old
+eski ⇒ old
+Güç op-amp’ı ⇒ Power op-amp
+sürekli ⇒ continuous
+sabit kazanç ⇒ fixed gain
+Araç radyosu ⇒ Car radio
+Araç ⇒ Car
+tipik uygulama ⇒ typical application
+Mini amfi ve kulaklık ⇒ Mini amp and headphones
+Mini amfi ⇒ Mini amp
+D sınıfı köprü ⇒ Class D bridge
+Köprü ⇒ Bridge
+köprü ⇒ bridge
+Akım kontrollü kazanç ⇒ Current-controlled gain
+Klasik OTA ⇒ Classic OTA
+eski phaser ve kompresörler ⇒ old phasers and compressors
+old phaser ve kompresörler ⇒ old phasers and compressors
+CMOS evirici ⇒ CMOS inverter
+Red Llama tipi overdrive ⇒ Red Llama type overdrive
+Şarjlı ⇒ Rechargeable
+Uzun ömürlü ⇒ Long life
+İnce kalem pil ⇒ AAA cell
+Kalem pil ⇒ AA cells
+taşınabilir amfi ⇒ portable amp
+Taşınabilir hoparlör ⇒ Portable speaker
+Düğme pil ⇒ Coin cell
+Kurşun-asit ⇒ Lead-acid
+Tipik gitar hoparlörü ⇒ Typical guitar speaker
+Combo amfi ⇒ Combo amp
+Bas kabini ⇒ Bass cabinet
+Cep amfisi, radyo ⇒ Pocket amp, radio
+Orta-bas ⇒ Mid-bass
+Tiz hoparlörü ⇒ Tweeter
+Alt bas ⇒ Sub-bass
+Dinamik kulaklık ⇒ Dynamic headphones
+Saf direnç ⇒ Pure resistance
+Tek bobin ⇒ Single coil
+dolgun ⇒ full-bodied
+Tek lambalı amfi ⇒ Single-tube amp
+Yaylı reverb sürücü ⇒ Spring reverb driver
+Hat trafosu ⇒ Line transformer
+Mikrofon giriş trafosu ⇒ Microphone input transformer
+Transistörlü radyo çıkışı ⇒ Transistor radio output
+İki ⇒ Two
+tipi ⇒ type
+itme-çekme ⇒ push-pull
+oktav ve ring modülatör ⇒ octave and ring modulator
+tremolo ve kompresör ⇒ tremolo and compressor
+El yapımı ⇒ Hand made
+eşdeğeri ⇒ equivalent
+eşi ⇒ complement
+güç ⇒ power
+sürücü ⇒ driver
+kulaklık ⇒ headphones
+anahtar ⇒ switching
+genel ⇒ general
+radyo ⇒ radio
