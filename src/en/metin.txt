@@ -446,6 +446,9 @@ Ses kartı ayarlarını aç ⇒ Open sound card settings
 MIDI ayarlarını aç ⇒ Open MIDI settings
 Sürüm ⇒ Version
 Bu sürümde neler var? ⇒ What is new in this version?
+Ses eklentisi yenilendi ⇒ Rebuilt audio add-on
+ASIO ses eklentisi yeniden derlendi; Microsoft'un ek çalışma dosyaları artık gerekmiyor ve paketten çıktı. ⇒ The ASIO audio add-on was rebuilt; Microsoft's extra runtime files are no longer needed and were removed from the package.
+Eksik lisans metinleri kurulum paketine eklendi. ⇒ Missing license texts were added to the installer.
 Program kendini günceller ⇒ The program updates itself
 31 Aralık 2026 ⇒ 31 December 2026
 Yeni sürüm çıkınca program haber verir. Ayarlar, Genel bölümündeki Güncelle düğmesi yeni sürümü indirir, kurar ve programı yeniden açar. Pedalların ve ayarların korunur. ⇒ The program tells you when a new version is out. The Update button in Settings, General downloads it, installs it and reopens the program. Your pedals and settings are kept.

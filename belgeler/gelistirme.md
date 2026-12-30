@@ -72,6 +72,9 @@ Solo keman, viyola, çello (`GOVDE`: gövde çınlamaları). `src/enstyuz.js`: s
 - Program adı Pedal Workshop oldu. Eski `%APPDATA%\Pedal Atolyesi` klasörü varsa veriler orada kalır; kurulum eski adlı kurulumu tanır ve yerinde günceller. Kayıt defteri anahtarı değişmedi.
 - Güncelleme: `masaustu/main.js` (`guncBak`, `guncKur`) GitHub'daki son sürüme bakar. Sınama: `test/guncelleme.js`.
 
+## 1.19.1
+- `masaustu/native/audify.node` artık `masaustu/eklenti/derle-audify.sh` ile MinGW'de derlenir; Opus çıkarıldı, MSVC çalışma zamanı DLL'leri gerekmez. ASIO SDK'sı GPLv3 lisanslı 2025 sürümüdür. ASIO SDK'sındaki örnek sürücüyle Wine'da denendi.
+
 ## Yeni sürüm yayımlama
 1. Numarayı `masaustu/package.json` ve `masaustu/kurulum.nsi` içinde artır, `src/surumler.js` listesinin başına notunu, `src/en/metin.txt` dosyasına çevirisini ekle.
 2. `cd masaustu && npm install && npm run dist` çalıştır (NSIS'in `makensis` komutu gerekir; Linux'ta Wine da gerekir).
