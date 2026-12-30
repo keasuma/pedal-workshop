@@ -49,6 +49,10 @@
         "to": "UCUNCU-TARAF.md"
       },
       {
+        "from": "../fonts/OFL.txt",
+        "to": "BARLOW-LISANSI.txt"
+      },
+      {
         "from": "../fonts/pedal/LISANS.txt",
         "to": "YAZI-TIPI-LISANSLARI.txt"
       }

@@ -6,7 +6,7 @@
 | audify 1.10.1 | MIT | `masaustu/native/audify-LICENSE.txt` |
 | RtAudio | MIT benzeri | `masaustu/native/rtaudio-LICENSE.txt` |
 | Steinberg ASIO SDK (RtAudio içinde) | GPLv3 | `LICENSE` |
-| Opus | BSD 3-Clause | https://opus-codec.org/license/ |
+| Opus | BSD 3-Clause | `masaustu/native/opus-LICENSE.txt` |
 | Microsoft Visual C++ çalışma zamanı | Microsoft yeniden dağıtım koşulları | `masaustu/native/` |
 | acorn | MIT | `arac/acorn-LISANS.txt` |
 | Barlow | SIL OFL 1.1 | `fonts/OFL.txt` |
