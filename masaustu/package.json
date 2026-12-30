@@ -23,7 +23,8 @@
       "asio-host.js",
       "ses-yolu.js",
       "native/**",
-      "app/**"
+      "app/**",
+      "!native/*LICENSE*"
     ],
     "asarUnpack": [
       "native/**"
@@ -42,21 +43,38 @@
     "extraFiles": [
       {
         "from": "../LICENSE",
-        "to": "LICENSE.txt"
+        "to": "Lisanslar/PEDAL-WORKSHOP-GPLv3.txt"
       },
       {
-        "from": "../UCUNCU-TARAF.md",
-        "to": "UCUNCU-TARAF.md"
+        "from": "../belgeler/ucuncu-taraf.md",
+        "to": "Lisanslar/ucuncu-taraf.md"
       },
       {
         "from": "../fonts/OFL.txt",
-        "to": "BARLOW-LISANSI.txt"
+        "to": "Lisanslar/BARLOW-LISANSI.txt"
       },
       {
         "from": "../fonts/pedal/LISANS.txt",
-        "to": "YAZI-TIPI-LISANSLARI.txt"
+        "to": "Lisanslar/YAZI-TIPI-LISANSLARI.txt"
+      },
+      {
+        "from": "native/audify-LICENSE.txt",
+        "to": "Lisanslar/audify-LICENSE.txt"
+      },
+      {
+        "from": "native/rtaudio-LICENSE.txt",
+        "to": "Lisanslar/rtaudio-LICENSE.txt"
+      },
+      {
+        "from": "native/asio-LICENSE.txt",
+        "to": "Lisanslar/asio-LICENSE.txt"
+      },
+      {
+        "from": "native/derleme-LICENSES.txt",
+        "to": "Lisanslar/derleme-LICENSES.txt"
       }
-    ]
+    ],
+    "afterPack": "./lisanslar.js"
   },
   "license": "GPL-3.0-only"
 }

@@ -40,6 +40,6 @@ Dosya düzeni, sınamalar ve yeni sürüm yayımlama adımları: [belgeler/gelis
 
 ## Lisans
 
-GNU GPL v3, bkz. [LICENSE](LICENSE). Üçüncü taraf bileşenler: [UCUNCU-TARAF.md](UCUNCU-TARAF.md).
+GNU GPL v3, bkz. [LICENSE](LICENSE). Üçüncü taraf bileşenler: [belgeler/ucuncu-taraf.md](belgeler/ucuncu-taraf.md).
 
 Hazır pedallarda geçen marka ve model adları sahiplerine aittir, yalnız hangi sesten esinlenildiğini anlatır. Bu proje o firmalarla bağlantılı değildir.

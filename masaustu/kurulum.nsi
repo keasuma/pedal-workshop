@@ -127,6 +127,13 @@ Section
   copy:
   ; eski sürümün ses eklentileri kalmasın
   RMDir /r "$INSTDIR\resources\app.asar.unpacked"
+  ; lisanslar 1.19.1'den beri Lisanslar klasöründe
+  Delete "$INSTDIR\LICENSE.electron.txt"
+  Delete "$INSTDIR\LICENSES.chromium.html"
+  Delete "$INSTDIR\LICENSE.txt"
+  Delete "$INSTDIR\UCUNCU-TARAF.md"
+  Delete "$INSTDIR\BARLOW-LISANSI.txt"
+  Delete "$INSTDIR\YAZI-TIPI-LISANSLARI.txt"
   SetOutPath "$INSTDIR"
   File /r "${KAYNAK}\*.*"
   WriteUninstaller "$INSTDIR\Kaldir.exe"
@@ -146,6 +153,7 @@ Section "Uninstall"
   ; yalnızca kurulan dosyalar silinir, kaydedilen pedallar (AppData) kalır
   RMDir /r "$INSTDIR\resources"
   RMDir /r "$INSTDIR\locales"
+  RMDir /r "$INSTDIR\Lisanslar"
   Delete "$INSTDIR\*.dll"
   Delete "$INSTDIR\*.pak"
   Delete "$INSTDIR\*.bin"

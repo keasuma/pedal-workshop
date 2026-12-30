@@ -5,7 +5,7 @@ const SIRADA = [];
 const SURUM = [
   ['1.19.1', '31 Aralık 2026', 'Ses eklentisi yenilendi', [
     'ASIO ses eklentisi yeniden derlendi; Microsoft\'un ek çalışma dosyaları artık gerekmiyor ve paketten çıktı.',
-    'Eksik lisans metinleri kurulum paketine eklendi.']],
+    'Eksik lisans metinleri eklendi, hepsi Lisanslar klasöründe toplandı.']],
   ['1.19.0', '31 Aralık 2026', 'Program kendini günceller', [
     'Yeni sürüm çıkınca program haber verir. Ayarlar, Genel bölümündeki Güncelle düğmesi yeni sürümü indirir, kurar ve programı yeniden açar. Pedalların ve ayarların korunur.',
     'Açılışta denetleme aynı yerden kapatılabilir.',
