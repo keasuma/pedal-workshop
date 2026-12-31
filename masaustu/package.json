@@ -1,7 +1,7 @@
 {
   "name": "pedal-workshop",
   "productName": "Pedal Workshop",
-  "version": "1.19.2",
+  "version": "1.19.3",
   "description": "Gitar efekt tasarım programı",
   "author": "Pedal Workshop",
   "main": "main.js",

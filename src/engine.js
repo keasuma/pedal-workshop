@@ -801,7 +801,9 @@ class Engine {
   applyProbe() { for (const c of this.ch) if (c.p && c.p.c) { const n = c.id === this.sel ? this.probe : 0; if (c.p.c.probe !== n) { c.p.c.probe = n < c.p.c.N ? n : 0; c.p.c.rebuild(); } } }
   ped(c, L, R, N) {
     const { tl, tr, S, sc } = this, b0 = this.si, sel = c.id === this.sel; if (sel) { this.got = true; for (let i = 0; i < N; i++) sc[0][(b0 + i) % S] = L[i]; }
-    if (c.p && (c.on || c.m > 0.001)) {
+    const olc = sel && c.p && c.p.c && c.p.c.probe && !c.on && c.m <= 0.001; // kapalı pedalda prob: devre ölçüm için çalışır, sesi zincire karışmaz
+    if (olc) { const { pl, pr } = this; pl.set(L.subarray(0, N)); pr.set(R.subarray(0, N)); c.p.run(pl, pr, N); let y = 0; for (let i = 0; i < N; i++) y += Math.abs(pl[i]); if (!(y < 1e6)) { try { c.p = this.make(c.fx); this.applyProbe(); } catch (e) { c.p = null; } } }
+    else if (c.p && (c.on || c.m > 0.001)) {
       for (let i = 0; i < N; i++) { tl[i] = L[i]; tr[i] = R[i]; }
       const { pl, pr } = this; if (c.pv) { pl.set(tl); pr.set(tr); c.pv.run(pl, pr, N); }
       c.p.run(L, R, N); let bad = false; const tg = db(c.trim || 0), xk = 1 / (0.015 * this.fs);

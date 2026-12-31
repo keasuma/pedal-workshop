@@ -275,7 +275,8 @@ Dalga ⇒ Waveform
 Spektrum ⇒ Spectrum
 Pedal çıkış seviyesi ⇒ Pedal output level
 Kalite (yükseldikçe işlemci yükü artar) ⇒ Quality (higher uses more CPU)
-Prob: ort. {0} V, ±{1} V ⇒ Probe: avg {0} V, ±{1} V
+{0}: ort. {1} V, ±{2} ⇒ {0}: avg {1} V, ±{2}
+Prob, pedal kapalı ⇒ Probe, pedal off
 giren ⇒ in
 çıkan ⇒ out
 Sesi başlatınca burada görünür ⇒ Shows here once audio is on

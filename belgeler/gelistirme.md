@@ -80,6 +80,9 @@ Solo keman, viyola, çello (`GOVDE`: gövde çınlamaları). `src/enstyuz.js`: s
 - `Notalar.izle`: çalan nota, ağ az emin olsa da gücü 32 ms içinde `PR.yr` katına çıkmışsa yeniden vurulmuş sayılır. `Enstruman.tus`: süren seslerde yeniden vuruş kısa boşluk ve vurguyla duyulur.
 - Ölçüm: `arac/nota-egitim/bm3.js` (`TOHUM` başka sahneler üretir), karar eşikleri için `ayar3.js`.
 
+## 1.19.3
+- `Engine.ped`: seçili pedal kapalıyken prob konmuşsa devre yalnız ölçüm için çalışır, çıkışı zincire karışmaz. Sınama: `node test/prob.js`, masaüstünde `xvfb-run -a node test/prob.js masa`.
+
 ## Yeni sürüm yayımlama
 1. Numarayı `masaustu/package.json` ve `masaustu/kurulum.nsi` içinde artır, `src/surumler.js` listesinin başına notunu, `src/en/metin.txt` dosyasına çevirisini ekle.
 2. `cd masaustu && npm install && npm run dist` çalıştır (NSIS'in `makensis` komutu gerekir; Linux'ta Wine da gerekir).

@@ -3,6 +3,9 @@
 /* Hazır ama henüz yayımlanmamış değişiklikler: yeni sürüm numarası verilirken SURUM'un başına taşınır ve burası boşaltılır. Programda görünmez. */
 const SIRADA = [];
 const SURUM = [
+  ['1.19.3', '31 Aralık 2026', 'Prob kapalı pedalda da çalışır', [
+    'Pedal kapalıyken prob düz çizgi gösteriyordu. Artık pedal açık olsaydı göreceğin dalgayı gösterir ve pedalın kapalı olduğunu yazar; sesin değişmez.',
+    'Prob dalgası kendi boyuna göre çizilir, küçük sinyaller de görünür. Yanındaki değer artık yalnız probun gerilimidir; önceden giren sinyal daha büyükse onu yazıyordu.']],
   ['1.19.2', '31 Aralık 2026', 'Enstrümanlar daha az nota kaçırır', [
     'Gitarda aynı anda birkaç nota çalarken ya da notaları hızlı değiştirirken saksofon, keman, koro gibi enstrümanlar nota yutuyordu. Nota tanıma yenilendi; denemelerde yutulan notalar yarıdan aza indi.',
     'Aynı notaya yeniden vurunca nefesli, yaylı, koro ve org sesleri artık yeniden vurgulanır; önceden ses kesintisiz sürdüğü için yeni vuruş zor duyuluyordu.']],
