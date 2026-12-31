@@ -3,6 +3,9 @@
 /* Hazır ama henüz yayımlanmamış değişiklikler: yeni sürüm numarası verilirken SURUM'un başına taşınır ve burası boşaltılır. Programda görünmez. */
 const SIRADA = [];
 const SURUM = [
+  ['1.19.2', '31 Aralık 2026', 'Enstrümanlar daha az nota kaçırır', [
+    'Gitarda aynı anda birkaç nota çalarken ya da notaları hızlı değiştirirken saksofon, keman, koro gibi enstrümanlar nota yutuyordu. Nota tanıma yenilendi; denemelerde yutulan notalar yarıdan aza indi.',
+    'Aynı notaya yeniden vurunca nefesli, yaylı, koro ve org sesleri artık yeniden vurgulanır; önceden ses kesintisiz sürdüğü için yeni vuruş zor duyuluyordu.']],
   ['1.19.1', '31 Aralık 2026', 'Ses eklentisi yenilendi', [
     'ASIO ses eklentisi yeniden derlendi; Microsoft\'un ek çalışma dosyaları artık gerekmiyor ve paketten çıktı.',
     'Eksik lisans metinleri eklendi, hepsi Lisanslar klasöründe toplandı.']],

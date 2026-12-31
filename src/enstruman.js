@@ -44,8 +44,8 @@ class Ag {
     for (let i = 0; i < A; i++) s[G + i] = ya[i]; this.carp(this.o, s, this.ob, y); for (let i = 0; i < 102; i++) y[i] = sg(y[i]); return y;
   }
 }
-/* Karar eşikleri. Vuruş yakınken (tz ms ya da ağ vuruş sezdiyse) ac, hiz; değilse ga ve gec adım. yv, yt: çalan notanın yeniden vurulması. kap, kn: susma */
-const PR = { ac: 0.78, sur: 1, hiz: 0.85, es: 0.7, vr: 0.7, yv: 0.85, yt: 0.5, yb: 14, kap: 0.08, kn: 8, gec: 14, ara: 20, tz: 100, ga: 0.85, yu: 0.15, ty: 0.7 };
+/* Karar eşikleri. Vuruş yakınken (tz ms ya da ağ vuruş sezdiyse) ac, hiz; değilse ga ve gec adım. yv, yt: çalan notanın yeniden vurulması; yl, yr: ağ az emin olsa da (yl) notanın gücü 32 ms içinde yr katına çıktıysa yeniden vurulmuş sayılır. kap, kn: susma */
+const PR = { ac: 0.7, sur: 1, hiz: 0.85, es: 0.5, vr: 0.6, yv: 0.9, yt: 0.8, yb: 14, kap: 0.08, kn: 8, gec: 7, ara: 14, tz: 100, ga: 0.75, yu: 0.15, ty: 0.7, yl: 0.25, yr: 1.4 };
 class Notalar {
   constructor(fs) {
     this.fs = fs; this.hop = Math.max(64, Math.round(0.0053 * fs / 32) * 32); this.c = 0; this.dk = Math.max(1, Math.round(fs / 12000)); this.f2 = fs / this.dk; this.dc = 0; this.lz = [0, 0, 0]; this.lk = 1 - Math.exp(-2 * Math.PI * 2600 / fs);
@@ -64,10 +64,10 @@ class Notalar {
   basla(m, ms) { const s = this.st[m], n = Math.min(this.dolu.length - 1, Math.round(ms * this.f2 / 1000)); s.on = 1; s.age = s.off = s.k = 0; this.ev.push([1, m, this.guc(m, this.oz.h[(this.oz.hi + 5) % 6]) / Math.max(0.3, this.dolu[n])]); }
   izle(sens) {
     const ms = this.since / this.fs * 1000, st = this.st, x = this.oz.oku(ms); if (this.oz.mx < db(sens)) { this.ag.sifirla(); for (let m = N0; m <= N1; m++) { const s = st[m]; s.k = 0; if (s.on) { s.on = 0; this.ev.push([0, m]); } } return; }
-    const p = this.p = this.ag.hesap(x); let yeni = false;
+    const p = this.p = this.ag.hesap(x), H = this.oz.h[(this.oz.hi + 5) % 6], art = m => this.guc(m, H) / (this.guc(m, this.oz.e) + 1e-9); let yeni = false;
     for (let m = N0; m <= N1; m++) { // q: çalıyor, u: yeni vuruldu. Vuruş yokken ya da nota yeni susmuşken daha çok kanıt istenir
       const s = st[m], q = p[m - N0], u = p[m - N0 + 51]; s.age++; s.u = Math.max(u, s.u * 0.9); const taze = ms < PR.tz || s.u > PR.yu; s.k = q > (taze ? PR.ac : PR.ga) ? s.k + 1 : 0;
-      if (s.on) { if (q < PR.kap) { if (++s.off > PR.kn) { s.on = s.age = 0; this.ev.push([0, m]); } } else s.off = 0; if (s.on && s.age > PR.yb && u > (ms < 70 ? PR.yt : PR.yv) && q > PR.es) { this.basla(m, ms); yeni = true; } }
+      if (s.on) { if (q < PR.kap) { if (++s.off > PR.kn) { s.on = s.age = 0; this.ev.push([0, m]); } } else s.off = 0; if (s.on && s.age > PR.yb && (u > (ms < 70 ? PR.yt : PR.yv) || (u > PR.yl && art(m) > PR.yr)) && q > PR.es) { this.basla(m, ms); yeni = true; } }
       else if (taze ? (u > PR.vr && q > PR.es) || (s.age > PR.ara && (s.k >= PR.sur || q > PR.hiz)) : s.k >= PR.gec && s.age > PR.ara) { this.basla(m, ms); yeni = true; }
     }
     if (yeni) for (let m = N0; m <= N1; m++) if (!st[m].on && p[m - N0] > PR.ty) this.basla(m, ms); // birlikte çalınanlar birlikte başlar
@@ -127,7 +127,7 @@ class Ses {
   }
   birak(s) { this.on = false; this.rl = s; }
   run(out, L, R, s, N, k, vib = .5) {
-    const { K, w, ph, dt, vb, vr, fs, tur } = this, sn = this.t / fs, u = this.u, w2 = this.w2, vd = u ? u.vd * vib * Math.min(1, Math.max(0, sn - 0.3) * 2.5) : tur > 5 ? 52 * vib * Math.min(1, Math.max(0, sn - 0.18) * 3.2) : tur === 4 ? 0 : (tur === 3 ? 16 : 9) * Math.min(1, Math.max(0, sn - 0.25) * 2), hd = (this.on ? this.lv : 0) * (u ? (1 + .12 * vib * Math.sin(vb[0] + .8) * Math.min(1, sn)) * (1 + .14 * Math.exp(-sn / .09)) : tur > 5 ? 1 + .22 * vib * Math.sin(vb[0] * 1.0 + .8) * Math.min(1, sn) + .06 * Math.sin(sn * 2.3 + this.m) : 1), c = 1 - Math.exp(-1 / (fs * (this.on ? this.at : this.rl / 4.5))); let e = this.e;
+    const { K, w, ph, dt, vb, vr, fs, tur } = this, sn = this.t / fs, u = this.u, w2 = this.w2, vd = u ? u.vd * vib * Math.min(1, Math.max(0, sn - 0.3) * 2.5) : tur > 5 ? 52 * vib * Math.min(1, Math.max(0, sn - 0.18) * 3.2) : tur === 4 ? 0 : (tur === 3 ? 16 : 9) * Math.min(1, Math.max(0, sn - 0.25) * 2), hd = (this.on ? this.lv : 0) * (1 + (this.yen || 0) * Math.exp(-sn / .08)) * (u ? (1 + .12 * vib * Math.sin(vb[0] + .8) * Math.min(1, sn)) * (1 + .14 * Math.exp(-sn / .09)) : tur > 5 ? 1 + .22 * vib * Math.sin(vb[0] * 1.0 + .8) * Math.min(1, sn) + .06 * Math.sin(sn * 2.3 + this.m) : 1), c = 1 - Math.exp(-1 / (fs * (this.on ? this.at : this.rl / 4.5))); let e = this.e;
     for (let j = 0; j < K; j++) {
       vb[j] += 2 * Math.PI * vr[j] * N / fs; const d = this.inc * Math.pow(2, (dt[j] + vd * Math.sin(vb[j]) - (u ? u.kay * Math.exp(-sn / .022) : 0)) / 1200), p = (j + 0.5) / K, gl = Math.cos(p * Math.PI / 2) * this.g * k, gr = Math.sin(p * Math.PI / 2) * this.g * k; let q = ph[j]; e = this.e;
       for (let i = 0; i < N; i++) { e += (hd - e) * c; const a = q | 0, t = q - a; let y = w[a] + (w[a + 1] - w[a]) * t; if (u) { const z = Math.min(1, e * e); y = y * z + (w2[a] + (w2[a + 1] - w2[a]) * t) * (1 - z); } y *= e; L[s + i] += y * gl; R[s + i] += y * gr; q += d; if (q >= DT) q -= DT; } ph[j] = q;
@@ -139,9 +139,9 @@ class Ses {
 const CK = { pno: 0, arp: 1, can: 2, koro: 3, org: 4, yay: 5, vln: 6, vla: 7, clo: 8, trp: 9, tbn: 10, sax: 11 };
 class Enstruman {
   constructor(fs) { this.fs = fs; this.nt = new Notalar(fs); this.fft = new FFT(DT); this.v = []; this.tmp = new Float32Array(128); this.bas = null; }
-  tus(tur, m, v, ton, s) { // aynı tuşa yeniden basılınca eskisi susar
-    for (const q of this.v) if (q.tur === tur && q.m === m) q.birak(tur === 1 || tur === 2 ? 0.25 : 0.12); const l = this.v.filter(q => q.tur === tur); if (l.length > 9) { let k = l[0]; for (const q of l) if (q.son < k.son) k = q; this.v.splice(this.v.indexOf(k), 1); }
-    this.v.push(tur < 3 ? new Tel(tur, m, v, this.fs, ton) : new Ses(tur, m, v, this.fs, ton, this.fft));
+  tus(tur, m, v, ton, s) { // aynı tuşa yeniden basılınca eskisi susar; süren seslerde kısa bir boşluk ve vurgu olur, yoksa yeni vuruş duyulmaz
+    let yen = 0; for (const q of this.v) if (q.tur === tur && q.m === m) { if (tur > 2 && q.e > 0.3) yen = tur > 5 ? 0.5 : 0.35; q.birak(tur === 1 || tur === 2 ? 0.25 : tur > 5 ? 0.02 : tur > 2 ? 0.05 : 0.12); } const l = this.v.filter(q => q.tur === tur); if (l.length > 9) { let k = l[0]; for (const q of l) if (q.son < k.son) k = q; this.v.splice(this.v.indexOf(k), 1); }
+    const y = tur < 3 ? new Tel(tur, m, v, this.fs, ton) : new Ses(tur, m, v, this.fs, ton, this.fft); y.yen = yen; this.v.push(y);
   }
   /* p: her enstrümanın seviyesi, dry: gitar, sus: uzatma, ton: parlaklık, sens: eşik, oct: oktav, level */
   run(L, R, s, N, p) {

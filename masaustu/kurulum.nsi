@@ -28,10 +28,10 @@ SetCompressor /SOLID lzma
 !insertmacro MUI_UNPAGE_CONFIRM
 !insertmacro MUI_UNPAGE_INSTFILES
 !insertmacro MUI_LANGUAGE "Turkish"
-VIProductVersion "1.19.1.0"
+VIProductVersion "1.19.2.0"
 VIAddVersionKey /LANG=1055 "ProductName" "${AD}"
 VIAddVersionKey /LANG=1055 "FileDescription" "${AD} kurulumu"
-VIAddVersionKey /LANG=1055 "FileVersion" "1.19.1"
+VIAddVersionKey /LANG=1055 "FileVersion" "1.19.2"
 VIAddVersionKey /LANG=1055 "LegalCopyright" ""
 ; Kurulu programın klasörünü bulur ve yerinde günceller. /D= ile verilen klasöre dokunmaz.
 ; 1.5.1 ve öncesi InstallLocation yazmıyordu; klasör DisplayIcon ve UninstallString içinden alınır.
@@ -142,7 +142,7 @@ Section
   CreateShortcut "$SMPROGRAMS\${AD}.lnk" "$INSTDIR\${EXE}"
   CreateShortcut "$DESKTOP\${AD}.lnk" "$INSTDIR\${EXE}"
   WriteRegStr HKCU "${REG}" "DisplayName" "${AD}"
-  WriteRegStr HKCU "${REG}" "DisplayVersion" "1.19.1"
+  WriteRegStr HKCU "${REG}" "DisplayVersion" "1.19.2"
   WriteRegStr HKCU "${REG}" "DisplayIcon" "$INSTDIR\${EXE}"
   WriteRegStr HKCU "${REG}" "InstallLocation" "$INSTDIR"
   WriteRegStr HKCU "${REG}" "UninstallString" '"$INSTDIR\Kaldir.exe"'

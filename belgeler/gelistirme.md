@@ -75,6 +75,11 @@ Solo keman, viyola, çello (`GOVDE`: gövde çınlamaları). `src/enstyuz.js`: s
 ## 1.19.1
 - `masaustu/native/audify.node` artık `masaustu/eklenti/derle-audify.sh` ile MinGW'de derlenir; Opus çıkarıldı, MSVC çalışma zamanı DLL'leri gerekmez. ASIO SDK'sı GPLv3 lisanslı 2025 sürümüdür. ASIO SDK'sındaki örnek sürücüyle Wine'da denendi.
 
+## 1.19.2
+- Nota yutma: ağ hızlı ve çınlayan ezgi, hızlı değişen iki ve üç ses sahneleriyle (`arac/nota-egitim/gen6.js`, `gen7.js`) yeniden eğitildi; eski ve yeni ağın ağırlıkları ortalandı (`ortala.py`), böylece işlemci yükü aynı kaldı.
+- `Notalar.izle`: çalan nota, ağ az emin olsa da gücü 32 ms içinde `PR.yr` katına çıkmışsa yeniden vurulmuş sayılır. `Enstruman.tus`: süren seslerde yeniden vuruş kısa boşluk ve vurguyla duyulur.
+- Ölçüm: `arac/nota-egitim/bm3.js` (`TOHUM` başka sahneler üretir), karar eşikleri için `ayar3.js`.
+
 ## Yeni sürüm yayımlama
 1. Numarayı `masaustu/package.json` ve `masaustu/kurulum.nsi` içinde artır, `src/surumler.js` listesinin başına notunu, `src/en/metin.txt` dosyasına çevirisini ekle.
 2. `cd masaustu && npm install && npm run dist` çalıştır (NSIS'in `makensis` komutu gerekir; Linux'ta Wine da gerekir).
